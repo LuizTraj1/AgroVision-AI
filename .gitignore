@@ -1,0 +1,76 @@
+
+# Ambientes virtuais
+.venv/
+.venv_agrovision/
+venv/
+env/
+
+# Datasets
+datasets/
+
+# Modelos treinados
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Resultados experimentais - revisar antes de publicar
+results/
+
+# Logs e arquivos temporarios
+logs/
+*.log
+*.out
+*.err
+*.zip
+*.tar.gz
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editores
+.vscode/
+.idea/
+
+# Credenciais e configuracoes privadas
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Backups de codigo
+*.bak
+*.bak_*
+*.backup
+*.old
+*~
+
+# Arquivos Android incompletos no NPAD
+/lib/
+
+# Versoes intermediarias da base fitopatologica
+/knowledge/doencas_revisao.json
+/knowledge/doencas_revisada_v2.json
+
+# Backups de codigo
+*.bak
+*.bak_*
+*.backup
+*.old
+*~
+
+# Arquivos Android incompletos no NPAD
+/lib/
+
+# Versoes intermediarias da base fitopatologica
+/knowledge/doencas_revisao.json
+/knowledge/doencas_revisada_v2.json

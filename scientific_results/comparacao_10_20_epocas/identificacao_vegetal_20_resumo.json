@@ -1,0 +1,13 @@
+{
+    "melhor_epoca": 15,
+    "melhor_f1_macro": 0.9980854392051697,
+    "metricas_melhor_validacao": {
+        "acuracia": 0.9981608390808105,
+        "precisao_macro": 0.998408317565918,
+        "recall_macro": 0.9977773427963257,
+        "f1_macro": 0.9980854392051697,
+        "loss": 0.005952280246412926
+    },
+    "tempo_total_segundos": 5696.458463689312,
+    "memoria_maxima_gpu_mib": 384.73388671875
+}

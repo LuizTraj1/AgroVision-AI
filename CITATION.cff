@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Caso utilize este projeto em trabalhos academicos, cite-o."
+title: "AgroVision AI: Classificacao de doencas foliares e analise de generalizacao de modelos de aprendizado profundo"
+type: software
+authors:
+  - family-names: "Pereira Trajano"
+    given-names: "Luiz Fernando"
+    affiliation: "Universidade Federal do Rio Grande do Norte"
+abstract: >
+  Projeto academico da disciplina de Aprendizado Profundo,
+  periodo 2026.2, da Escola de Ciencias e Tecnologia da UFRN,
+  ministrada pelo professor Helton Maia.
+keywords:
+  - deep learning
+  - computer vision
+  - plant disease classification
+  - EfficientNet
+  - domain generalization
+  - transfer learning
+  - precision agriculture

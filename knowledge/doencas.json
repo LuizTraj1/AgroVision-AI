@@ -1,0 +1,1514 @@
+{
+  "Apple___Apple_scab": {
+    "indice_classe": 0,
+    "classe_original": "Apple___Apple_scab",
+    "cultura": "Macieira",
+    "nome": "Sarna da macieira",
+    "tipo": "Fungo",
+    "agentes_associados": [
+      "Venturia inaequalis"
+    ],
+    "descricao": "Doença que afeta folhas e frutos da macieira.",
+    "sintomas": [
+      "Manchas verde-oliva que escurecem.",
+      "Lesões foliares irregulares.",
+      "Queda prematura de folhas."
+    ],
+    "condicoes_favoraveis": [
+      "Chuvas",
+      "Molhamento foliar prolongado"
+    ],
+    "disseminacao": "Esporos produzidos em tecidos infectados, dispersos pelo vento e pela água.",
+    "prevencao": [
+      "Manejar folhas infectadas caídas.",
+      "Melhorar a ventilação da copa.",
+      "Utilizar cultivares resistentes."
+    ],
+    "referencias": [
+      "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/apple-scab",
+      "https://www.cnpuv.embrapa.br/uzum/maca/sarna.html"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Macieira",
+    "nome_cientifico": "Malus domestica",
+    "categoria": "Doença fúngica",
+    "nome_original_dataset": "Apple scab",
+    "nomes_alternativos": [],
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [
+      "https://www.cnpuv.embrapa.br/uzum/maca/sarna.html"
+    ],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Apple___Black_rot": {
+    "indice_classe": 1,
+    "classe_original": "Apple___Black_rot",
+    "cultura": "Macieira",
+    "nome": "Podridão negra da macieira",
+    "tipo": "Fungo",
+    "agentes_associados": [
+      "Diplodia seriata (Botryosphaeria obtusa)"
+    ],
+    "descricao": "Doença capaz de provocar manchas foliares, podridão dos frutos e cancros.",
+    "sintomas": [
+      "Manchas com centro claro e margem escura.",
+      "Lesões em frutos.",
+      "Cancros em ramos."
+    ],
+    "condicoes_favoraveis": [
+      "Umidade",
+      "Presença de tecidos mortos"
+    ],
+    "disseminacao": "Esporos provenientes de tecidos infectados.",
+    "prevencao": [
+      "Remover frutos mumificados.",
+      "Manejar ramos mortos e infectados.",
+      "Higienizar ferramentas de poda."
+    ],
+    "referencias": [
+      "https://extension.unh.edu/resource/frogeye-leaf-spot-black-rot-apple-0",
+      "https://extension.psu.edu/pome-fruit-disease-black-rot-and-frogeye-leaf-spot"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Macieira",
+    "nome_cientifico": "Malus domestica",
+    "categoria": "Doença fúngica",
+    "nome_original_dataset": "Black rot",
+    "nomes_alternativos": [
+      "Mancha foliar olho-de-rã"
+    ],
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [
+      "https://extension.psu.edu/pome-fruit-disease-black-rot-and-frogeye-leaf-spot"
+    ],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Apple___Cedar_apple_rust": {
+    "indice_classe": 2,
+    "classe_original": "Apple___Cedar_apple_rust",
+    "cultura": "Macieira",
+    "nome": "Ferrugem da macieira associada ao junípero",
+    "tipo": "Fungo",
+    "agentes_associados": [
+      "Gymnosporangium juniperi-virginianae"
+    ],
+    "descricao": "Ferrugem que alterna seu ciclo entre macieiras e juníperos suscetíveis.",
+    "sintomas": [
+      "Manchas amarelas ou alaranjadas.",
+      "Estruturas fúngicas nas folhas."
+    ],
+    "condicoes_favoraveis": [
+      "Umidade",
+      "Presença de hospedeiros alternativos"
+    ],
+    "disseminacao": "Esporos transportados pelo vento.",
+    "prevencao": [
+      "Utilizar variedades resistentes.",
+      "Monitorar hospedeiros alternativos."
+    ],
+    "referencias": [
+      "https://content.ces.ncsu.edu/cedar-apple-rusts"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais. A classe de referência descreve uma ferrugem com ciclo entre macieiras e juníperos; a previsão não comprova ocorrência local do agente.",
+    "planta_nome": "Macieira",
+    "nome_cientifico": "Malus domestica",
+    "categoria": "Doença fúngica",
+    "nome_original_dataset": "Cedar apple rust",
+    "nomes_alternativos": [],
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [
+      "https://content.ces.ncsu.edu/cedar-apple-rusts"
+    ],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Apple___healthy": {
+    "indice_classe": 3,
+    "classe_original": "Apple___healthy",
+    "cultura": "Macieira",
+    "nome": "Folha aparentemente saudável",
+    "tipo": "Saudável",
+    "agentes_associados": [],
+    "descricao": "A imagem foi classificada na categoria saudável do conjunto de treinamento. Isso não comprova a ausência de doenças ou pragas.",
+    "sintomas": [
+      "A classe saudável representa folhas com aparência compatível com ausência de sintomas visíveis."
+    ],
+    "condicoes_favoraveis": [],
+    "disseminacao": "Não se aplica.",
+    "prevencao": [
+      "Monitorar regularmente a planta.",
+      "Manter irrigação e nutrição adequadas.",
+      "Investigar novos sintomas caso apareçam."
+    ],
+    "referencias": [],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação como saudável não exclui infecções latentes, doenças não contempladas ou problemas não visíveis na fotografia.",
+    "planta_nome": "Macieira",
+    "nome_cientifico": "Malus domestica",
+    "categoria": "Sem sintomas aparentes",
+    "nome_original_dataset": "healthy",
+    "nomes_alternativos": [],
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Não se aplica à classe saudável; aviso sobre limitações do modelo mantido."
+  },
+  "Blueberry___healthy": {
+    "indice_classe": 4,
+    "classe_original": "Blueberry___healthy",
+    "cultura": "Mirtilo",
+    "nome": "Folha aparentemente saudável",
+    "tipo": "Saudável",
+    "agentes_associados": [],
+    "descricao": "A imagem foi classificada na categoria saudável do conjunto de treinamento. Isso não comprova a ausência de doenças ou pragas.",
+    "sintomas": [
+      "A classe saudável representa folhas com aparência compatível com ausência de sintomas visíveis."
+    ],
+    "condicoes_favoraveis": [],
+    "disseminacao": "Não se aplica.",
+    "prevencao": [
+      "Monitorar regularmente a planta.",
+      "Manter irrigação e nutrição adequadas.",
+      "Investigar novos sintomas caso apareçam."
+    ],
+    "referencias": [],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação como saudável não exclui infecções latentes, doenças não contempladas ou problemas não visíveis na fotografia.",
+    "planta_nome": "Mirtilo",
+    "nome_cientifico": "Vaccinium spp.",
+    "categoria": "Sem sintomas aparentes",
+    "nome_original_dataset": "healthy",
+    "nomes_alternativos": [],
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Não se aplica à classe saudável; aviso sobre limitações do modelo mantido."
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "indice_classe": 5,
+    "classe_original": "Cherry_(including_sour)___Powdery_mildew",
+    "cultura": "Cerejeira",
+    "nome": "Oídio da cerejeira",
+    "tipo": "Fungo",
+    "agentes_associados": [
+      "Podosphaera cerasi"
+    ],
+    "descricao": "Doença que produz crescimento fúngico superficial nas folhas.",
+    "sintomas": [
+      "Revestimento esbranquiçado.",
+      "Enrolamento das folhas.",
+      "Redução do vigor."
+    ],
+    "condicoes_favoraveis": [
+      "Copas densas",
+      "Umidade elevada"
+    ],
+    "disseminacao": "Esporos dispersos pelo vento.",
+    "prevencao": [
+      "Melhorar a ventilação da copa.",
+      "Utilizar cultivares menos suscetíveis."
+    ],
+    "referencias": [
+      "https://extension.usu.edu/planthealth/research/cherry-powdery-mildew-in-utah"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Cerejeira",
+    "nome_cientifico": "Prunus avium / Prunus cerasus",
+    "categoria": "Doença fúngica",
+    "nome_original_dataset": "Powdery mildew",
+    "nomes_alternativos": [],
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [
+      "https://extension.usu.edu/planthealth/research/cherry-powdery-mildew-in-utah"
+    ],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Cherry_(including_sour)___healthy": {
+    "indice_classe": 6,
+    "classe_original": "Cherry_(including_sour)___healthy",
+    "cultura": "Cerejeira",
+    "nome": "Folha aparentemente saudável",
+    "tipo": "Saudável",
+    "agentes_associados": [],
+    "descricao": "A imagem foi classificada na categoria saudável do conjunto de treinamento. Isso não comprova a ausência de doenças ou pragas.",
+    "sintomas": [
+      "A classe saudável representa folhas com aparência compatível com ausência de sintomas visíveis."
+    ],
+    "condicoes_favoraveis": [],
+    "disseminacao": "Não se aplica.",
+    "prevencao": [
+      "Monitorar regularmente a planta.",
+      "Manter irrigação e nutrição adequadas.",
+      "Investigar novos sintomas caso apareçam."
+    ],
+    "referencias": [],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação como saudável não exclui infecções latentes, doenças não contempladas ou problemas não visíveis na fotografia.",
+    "planta_nome": "Cerejeira",
+    "nome_cientifico": "Prunus avium / Prunus cerasus",
+    "categoria": "Sem sintomas aparentes",
+    "nome_original_dataset": "healthy",
+    "nomes_alternativos": [],
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Não se aplica à classe saudável; aviso sobre limitações do modelo mantido."
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "indice_classe": 7,
+    "classe_original": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "cultura": "Milho",
+    "nome": "Cercosporiose do milho",
+    "tipo": "Fungo",
+    "agentes_associados": [
+      "Cercospora zeae-maydis",
+      "Cercospora zeina"
+    ],
+    "descricao": "Doença foliar conhecida como cercosporiose.",
+    "sintomas": [
+      "Lesões alongadas e retangulares.",
+      "Manchas acinzentadas limitadas pelas nervuras.",
+      "Necrose foliar."
+    ],
+    "condicoes_favoraveis": [
+      "Umidade elevada",
+      "Molhamento foliar"
+    ],
+    "disseminacao": "Esporos e resíduos culturais infectados.",
+    "prevencao": [
+      "Realizar rotação de culturas.",
+      "Utilizar híbridos resistentes.",
+      "Monitorar a severidade da doença."
+    ],
+    "referencias": [
+      "https://extension.umn.edu/agriculture/crop-production/corn/gray-leaf-spot-on-corn",
+      "https://www.embrapa.br/web/agencia-de-informacao-tecnologica/cultivos/milho/producao/pragas-e-doencas/doencas/doencas-foliares"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Milho",
+    "nome_cientifico": "Zea mays",
+    "categoria": "Doença fúngica",
+    "nome_original_dataset": "Cercospora leaf spot Gray leaf spot",
+    "nomes_alternativos": [
+      "Mancha cinzenta"
+    ],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Corn_(maize)___Common_rust_": {
+    "indice_classe": 8,
+    "classe_original": "Corn_(maize)___Common_rust_",
+    "cultura": "Milho",
+    "nome": "Ferrugem comum do milho",
+    "tipo": "Fungo",
+    "agentes_associados": [
+      "Puccinia sorghi"
+    ],
+    "descricao": "Ferrugem que afeta a superfície das folhas.",
+    "sintomas": [
+      "Pústulas marrons ou avermelhadas.",
+      "Pústulas em ambas as faces foliares."
+    ],
+    "condicoes_favoraveis": [
+      "Temperaturas moderadas",
+      "Umidade"
+    ],
+    "disseminacao": "Esporos transportados pelo vento.",
+    "prevencao": [
+      "Utilizar híbridos resistentes.",
+      "Monitorar o aparecimento de pústulas."
+    ],
+    "referencias": [
+      "https://extension.umn.edu/agriculture/crop-production/corn/common-rust-on-corn",
+      "https://www.embrapa.br/web/agencia-de-informacao-tecnologica/cultivos/milho/producao/pragas-e-doencas/doencas/doencas-foliares"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Milho",
+    "nome_cientifico": "Zea mays",
+    "categoria": "Doença fúngica",
+    "nome_original_dataset": "Common rust",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "indice_classe": 9,
+    "classe_original": "Corn_(maize)___Northern_Leaf_Blight",
+    "cultura": "Milho",
+    "nome": "Helmintosporiose do milho",
+    "tipo": "Fungo",
+    "agentes_associados": [
+      "Exserohilum turcicum"
+    ],
+    "descricao": "Doença foliar conhecida como northern leaf blight.",
+    "sintomas": [
+      "Lesões alongadas semelhantes a charutos.",
+      "Manchas cinzentas ou marrons.",
+      "Secamento do tecido foliar."
+    ],
+    "condicoes_favoraveis": [
+      "Umidade",
+      "Temperaturas moderadas"
+    ],
+    "disseminacao": "Esporos originados de resíduos infectados.",
+    "prevencao": [
+      "Utilizar híbridos resistentes.",
+      "Realizar rotação de culturas."
+    ],
+    "referencias": [
+      "https://extension.umn.edu/agriculture/crop-production/corn/northern-corn-leaf-blight",
+      "https://www.embrapa.br/web/agencia-de-informacao-tecnologica/cultivos/milho/producao/pragas-e-doencas/doencas/doencas-foliares"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Milho",
+    "nome_cientifico": "Zea mays",
+    "categoria": "Doença fúngica",
+    "nome_original_dataset": "Northern Leaf Blight",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Corn_(maize)___healthy": {
+    "indice_classe": 10,
+    "classe_original": "Corn_(maize)___healthy",
+    "cultura": "Milho",
+    "nome": "Folha aparentemente saudável",
+    "tipo": "Saudável",
+    "agentes_associados": [],
+    "descricao": "A imagem foi classificada na categoria saudável do conjunto de treinamento. Isso não comprova a ausência de doenças ou pragas.",
+    "sintomas": [
+      "A classe saudável representa folhas com aparência compatível com ausência de sintomas visíveis."
+    ],
+    "condicoes_favoraveis": [],
+    "disseminacao": "Não se aplica.",
+    "prevencao": [
+      "Monitorar regularmente a planta.",
+      "Manter irrigação e nutrição adequadas.",
+      "Investigar novos sintomas caso apareçam."
+    ],
+    "referencias": [],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação como saudável não exclui infecções latentes, doenças não contempladas ou problemas não visíveis na fotografia.",
+    "planta_nome": "Milho",
+    "nome_cientifico": "Zea mays",
+    "categoria": "Sem sintomas aparentes",
+    "nome_original_dataset": "healthy",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Não se aplica à classe saudável; aviso sobre limitações do modelo mantido."
+  },
+  "Grape___Black_rot": {
+    "indice_classe": 11,
+    "classe_original": "Grape___Black_rot",
+    "cultura": "Videira",
+    "nome": "Podridão negra da videira",
+    "tipo": "Fungo",
+    "agentes_associados": [
+      "Phyllosticta ampelicida (Guignardia bidwellii)"
+    ],
+    "descricao": "Doença que pode afetar folhas, brotos e frutos.",
+    "sintomas": [
+      "Manchas foliares marrons.",
+      "Pequenos pontos escuros nas lesões.",
+      "Frutos escurecidos e mumificados."
+    ],
+    "condicoes_favoraveis": [
+      "Chuvas",
+      "Molhamento prolongado"
+    ],
+    "disseminacao": "Esporos provenientes de frutos e tecidos infectados.",
+    "prevencao": [
+      "Remover frutos mumificados.",
+      "Melhorar a ventilação da vegetação."
+    ],
+    "referencias": [
+      "https://www.uaex.uada.edu/yard-garden/plant-health-clinic/disease-notes/posts/grape-black-rot.aspx"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Videira",
+    "nome_cientifico": "Vitis spp.",
+    "categoria": "Doença fúngica",
+    "nome_original_dataset": "Black rot",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "indice_classe": 12,
+    "classe_original": "Grape___Esca_(Black_Measles)",
+    "cultura": "Videira",
+    "nome": "Esca da videira",
+    "tipo": "Complexo fúngico",
+    "agentes_associados": [
+      "Phaeomoniella chlamydospora",
+      "Phaeoacremonium spp.",
+      "Outros fungos associados a doenças do lenho"
+    ],
+    "descricao": "Complexo de doenças associado ao lenho e a sintomas foliares da videira.",
+    "sintomas": [
+      "Faixas necróticas entre nervuras.",
+      "Aspecto de listras nas folhas.",
+      "Declínio ou perda de vigor."
+    ],
+    "condicoes_favoraveis": [
+      "Ferimentos de poda",
+      "Histórico de infecção"
+    ],
+    "disseminacao": "Infecções associadas ao lenho e a ferimentos.",
+    "prevencao": [
+      "Utilizar material propagativo sadio.",
+      "Adotar boas práticas de poda.",
+      "Solicitar avaliação especializada do lenho."
+    ],
+    "referencias": [
+      "https://ipm.ucanr.edu/agriculture/grape/esca-black-measles/"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Videira",
+    "nome_cientifico": "Vitis spp.",
+    "categoria": "Complexo de doenças fúngicas",
+    "nome_original_dataset": "Esca (Black Measles)",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "indice_classe": 13,
+    "classe_original": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "cultura": "Videira",
+    "nome": "Mancha-das-folhas da videira",
+    "tipo": "Fungo",
+    "agentes_associados": [
+      "Pseudocercospora vitis (Isariopsis clavispora)"
+    ],
+    "descricao": "Doença foliar conhecida como mancha de Isariopsis.",
+    "sintomas": [
+      "Manchas irregulares avermelhadas ou marrons.",
+      "Escurecimento e necrose das lesões."
+    ],
+    "condicoes_favoraveis": [
+      "Umidade",
+      "Vegetação pouco ventilada"
+    ],
+    "disseminacao": "Esporos produzidos em tecidos infectados.",
+    "prevencao": [
+      "Melhorar a circulação de ar.",
+      "Monitorar folhas e sintomas."
+    ],
+    "referencias": [
+      "https://www.infoteca.cnptia.embrapa.br/handle/doc/1060452",
+      "https://www.infectario.ufv.br/doencas-da-videira/"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Videira",
+    "nome_cientifico": "Vitis spp.",
+    "categoria": "Doença fúngica",
+    "nome_original_dataset": "Leaf blight (Isariopsis Leaf Spot)",
+    "nomes_alternativos": [
+      "Mancha de Isariopsis"
+    ],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [
+      "https://www.infoteca.cnptia.embrapa.br/handle/doc/1060452",
+      "https://www.infectario.ufv.br/doencas-da-videira/"
+    ],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Grape___healthy": {
+    "indice_classe": 14,
+    "classe_original": "Grape___healthy",
+    "cultura": "Videira",
+    "nome": "Folha aparentemente saudável",
+    "tipo": "Saudável",
+    "agentes_associados": [],
+    "descricao": "A imagem foi classificada na categoria saudável do conjunto de treinamento. Isso não comprova a ausência de doenças ou pragas.",
+    "sintomas": [
+      "A classe saudável representa folhas com aparência compatível com ausência de sintomas visíveis."
+    ],
+    "condicoes_favoraveis": [],
+    "disseminacao": "Não se aplica.",
+    "prevencao": [
+      "Monitorar regularmente a planta.",
+      "Manter irrigação e nutrição adequadas.",
+      "Investigar novos sintomas caso apareçam."
+    ],
+    "referencias": [],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação como saudável não exclui infecções latentes, doenças não contempladas ou problemas não visíveis na fotografia.",
+    "planta_nome": "Videira",
+    "nome_cientifico": "Vitis spp.",
+    "categoria": "Sem sintomas aparentes",
+    "nome_original_dataset": "healthy",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Não se aplica à classe saudável; aviso sobre limitações do modelo mantido."
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "indice_classe": 15,
+    "classe_original": "Orange___Haunglongbing_(Citrus_greening)",
+    "cultura": "Laranjeira",
+    "nome": "Greening dos citros",
+    "tipo": "Bactéria",
+    "agentes_associados": [
+      "Candidatus Liberibacter asiaticus",
+      "Candidatus Liberibacter americanus"
+    ],
+    "descricao": "Doença sistêmica dos citros que compromete o desenvolvimento e a produtividade.",
+    "sintomas": [
+      "Amarelecimento assimétrico das folhas.",
+      "Frutos deformados.",
+      "Redução do vigor da planta."
+    ],
+    "condicoes_favoraveis": [
+      "Presença do psilídeo vetor",
+      "Plantas infectadas"
+    ],
+    "disseminacao": "Transmissão principalmente pelo psilídeo Diaphorina citri e material propagativo infectado.",
+    "prevencao": [
+      "Utilizar mudas certificadas.",
+      "Monitorar o psilídeo.",
+      "Comunicar a suspeita à assistência técnica ou defesa fitossanitária."
+    ],
+    "referencias": [
+      "https://www.fundecitrus.com.br/pragas-e-doencas/greening-e-psilideo/",
+      "https://ipm.ucanr.edu/agriculture/citrus/huanglongbing/"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Laranjeira",
+    "nome_cientifico": "Citrus spp.",
+    "categoria": "Doença bacteriana",
+    "nome_original_dataset": "Haunglongbing (Citrus greening)",
+    "nomes_alternativos": [
+      "Huanglongbing",
+      "HLB"
+    ],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Peach___Bacterial_spot": {
+    "indice_classe": 16,
+    "classe_original": "Peach___Bacterial_spot",
+    "cultura": "Pessegueiro",
+    "nome": "Mancha bacteriana do pessegueiro",
+    "tipo": "Bactéria",
+    "agentes_associados": [
+      "Xanthomonas arboricola pv. pruni"
+    ],
+    "descricao": "Bacteriose que pode afetar folhas, ramos e frutos.",
+    "sintomas": [
+      "Pequenas manchas escuras.",
+      "Perfurações nas folhas.",
+      "Lesões nos frutos."
+    ],
+    "condicoes_favoraveis": [
+      "Chuvas",
+      "Umidade",
+      "Cultivares suscetíveis"
+    ],
+    "disseminacao": "Dispersão por respingos de água e tecidos infectados.",
+    "prevencao": [
+      "Utilizar material propagativo sadio.",
+      "Evitar desequilíbrios nutricionais.",
+      "Monitorar a ocorrência da bacteriose."
+    ],
+    "referencias": [
+      "https://www.cnpuv.embrapa.br/uzum/pessego/bacteriose.html"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Pessegueiro",
+    "nome_cientifico": "Prunus persica",
+    "categoria": "Doença bacteriana",
+    "nome_original_dataset": "Bacterial spot",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Peach___healthy": {
+    "indice_classe": 17,
+    "classe_original": "Peach___healthy",
+    "cultura": "Pessegueiro",
+    "nome": "Folha aparentemente saudável",
+    "tipo": "Saudável",
+    "agentes_associados": [],
+    "descricao": "A imagem foi classificada na categoria saudável do conjunto de treinamento. Isso não comprova a ausência de doenças ou pragas.",
+    "sintomas": [
+      "A classe saudável representa folhas com aparência compatível com ausência de sintomas visíveis."
+    ],
+    "condicoes_favoraveis": [],
+    "disseminacao": "Não se aplica.",
+    "prevencao": [
+      "Monitorar regularmente a planta.",
+      "Manter irrigação e nutrição adequadas.",
+      "Investigar novos sintomas caso apareçam."
+    ],
+    "referencias": [],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação como saudável não exclui infecções latentes, doenças não contempladas ou problemas não visíveis na fotografia.",
+    "planta_nome": "Pessegueiro",
+    "nome_cientifico": "Prunus persica",
+    "categoria": "Sem sintomas aparentes",
+    "nome_original_dataset": "healthy",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Não se aplica à classe saudável; aviso sobre limitações do modelo mantido."
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "indice_classe": 18,
+    "classe_original": "Pepper,_bell___Bacterial_spot",
+    "cultura": "Pimentão",
+    "nome": "Mancha bacteriana do pimentão",
+    "tipo": "Bactéria",
+    "agentes_associados": [
+      "Xanthomonas spp."
+    ],
+    "descricao": "Doença bacteriana capaz de afetar folhas e frutos.",
+    "sintomas": [
+      "Pequenas manchas escuras.",
+      "Lesões foliares necróticas.",
+      "Manchas e lesões nos frutos."
+    ],
+    "condicoes_favoraveis": [
+      "Calor",
+      "Umidade elevada"
+    ],
+    "disseminacao": "Sementes, mudas, respingos de água e contato com plantas infectadas.",
+    "prevencao": [
+      "Utilizar sementes e mudas sadias.",
+      "Evitar molhamento foliar.",
+      "Higienizar ferramentas."
+    ],
+    "referencias": [
+      "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/bacterial-spot-of-tomato-and-pepper"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Pimentão",
+    "nome_cientifico": "Capsicum annuum",
+    "categoria": "Doença bacteriana",
+    "nome_original_dataset": "Bacterial spot",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Pepper,_bell___healthy": {
+    "indice_classe": 19,
+    "classe_original": "Pepper,_bell___healthy",
+    "cultura": "Pimentão",
+    "nome": "Folha aparentemente saudável",
+    "tipo": "Saudável",
+    "agentes_associados": [],
+    "descricao": "A imagem foi classificada na categoria saudável do conjunto de treinamento. Isso não comprova a ausência de doenças ou pragas.",
+    "sintomas": [
+      "A classe saudável representa folhas com aparência compatível com ausência de sintomas visíveis."
+    ],
+    "condicoes_favoraveis": [],
+    "disseminacao": "Não se aplica.",
+    "prevencao": [
+      "Monitorar regularmente a planta.",
+      "Manter irrigação e nutrição adequadas.",
+      "Investigar novos sintomas caso apareçam."
+    ],
+    "referencias": [],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação como saudável não exclui infecções latentes, doenças não contempladas ou problemas não visíveis na fotografia.",
+    "planta_nome": "Pimentão",
+    "nome_cientifico": "Capsicum annuum",
+    "categoria": "Sem sintomas aparentes",
+    "nome_original_dataset": "healthy",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Não se aplica à classe saudável; aviso sobre limitações do modelo mantido."
+  },
+  "Potato___Early_blight": {
+    "indice_classe": 20,
+    "classe_original": "Potato___Early_blight",
+    "cultura": "Batateira",
+    "nome": "Mancha-de-alternária da batata",
+    "tipo": "Fungo",
+    "agentes_associados": [
+      "Alternaria grandis",
+      "Alternaria solani"
+    ],
+    "descricao": "Doença fúngica que provoca lesões foliares necróticas.",
+    "sintomas": [
+      "Manchas marrons com anéis concêntricos.",
+      "Amarelecimento ao redor das lesões.",
+      "Sintomas frequentes em folhas mais velhas."
+    ],
+    "condicoes_favoraveis": [
+      "Umidade",
+      "Temperaturas moderadas a elevadas"
+    ],
+    "disseminacao": "Esporos, resíduos infectados e respingos.",
+    "prevencao": [
+      "Realizar rotação de culturas.",
+      "Utilizar material propagativo sadio.",
+      "Evitar molhamento prolongado das folhas."
+    ],
+    "referencias": [
+      "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato",
+      "https://www.embrapa.br/en/web/hortalicas/batata/doencas"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Batata",
+    "nome_cientifico": "Solanum tuberosum",
+    "categoria": "Doença fúngica",
+    "nome_original_dataset": "Early blight",
+    "nomes_alternativos": [
+      "Pinta-preta",
+      "Alternária"
+    ],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [
+      "https://www.embrapa.br/en/web/hortalicas/batata/doencas"
+    ],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Potato___Late_blight": {
+    "indice_classe": 21,
+    "classe_original": "Potato___Late_blight",
+    "cultura": "Batateira",
+    "nome": "Requeima da batata",
+    "tipo": "Oomiceto",
+    "agentes_associados": [
+      "Phytophthora infestans"
+    ],
+    "descricao": "Doença capaz de causar necrose extensa e rápido comprometimento da planta.",
+    "sintomas": [
+      "Lesões irregulares de aspecto úmido.",
+      "Manchas marrons ou escuras.",
+      "Crescimento esbranquiçado sob alta umidade."
+    ],
+    "condicoes_favoraveis": [
+      "Temperaturas amenas",
+      "Umidade elevada"
+    ],
+    "disseminacao": "Estruturas infecciosas dispersas pelo vento e material vegetal infectado.",
+    "prevencao": [
+      "Utilizar material propagativo sadio.",
+      "Monitorar períodos favoráveis à infecção.",
+      "Buscar orientação técnica rapidamente."
+    ],
+    "referencias": [
+      "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight",
+      "https://www.embrapa.br/en/web/hortalicas/batata/doencas"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Batata",
+    "nome_cientifico": "Solanum tuberosum",
+    "categoria": "Doença causada por oomiceto",
+    "nome_original_dataset": "Late blight",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [
+      "https://www.embrapa.br/en/web/hortalicas/batata/doencas"
+    ],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Potato___healthy": {
+    "indice_classe": 22,
+    "classe_original": "Potato___healthy",
+    "cultura": "Batateira",
+    "nome": "Folha aparentemente saudável",
+    "tipo": "Saudável",
+    "agentes_associados": [],
+    "descricao": "A imagem foi classificada na categoria saudável do conjunto de treinamento. Isso não comprova a ausência de doenças ou pragas.",
+    "sintomas": [
+      "A classe saudável representa folhas com aparência compatível com ausência de sintomas visíveis."
+    ],
+    "condicoes_favoraveis": [],
+    "disseminacao": "Não se aplica.",
+    "prevencao": [
+      "Monitorar regularmente a planta.",
+      "Manter irrigação e nutrição adequadas.",
+      "Investigar novos sintomas caso apareçam."
+    ],
+    "referencias": [],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação como saudável não exclui infecções latentes, doenças não contempladas ou problemas não visíveis na fotografia.",
+    "planta_nome": "Batata",
+    "nome_cientifico": "Solanum tuberosum",
+    "categoria": "Sem sintomas aparentes",
+    "nome_original_dataset": "healthy",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Não se aplica à classe saudável; aviso sobre limitações do modelo mantido."
+  },
+  "Raspberry___healthy": {
+    "indice_classe": 23,
+    "classe_original": "Raspberry___healthy",
+    "cultura": "Framboeseira",
+    "nome": "Folha aparentemente saudável",
+    "tipo": "Saudável",
+    "agentes_associados": [],
+    "descricao": "A imagem foi classificada na categoria saudável do conjunto de treinamento. Isso não comprova a ausência de doenças ou pragas.",
+    "sintomas": [
+      "A classe saudável representa folhas com aparência compatível com ausência de sintomas visíveis."
+    ],
+    "condicoes_favoraveis": [],
+    "disseminacao": "Não se aplica.",
+    "prevencao": [
+      "Monitorar regularmente a planta.",
+      "Manter irrigação e nutrição adequadas.",
+      "Investigar novos sintomas caso apareçam."
+    ],
+    "referencias": [],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação como saudável não exclui infecções latentes, doenças não contempladas ou problemas não visíveis na fotografia.",
+    "planta_nome": "Framboeseira",
+    "nome_cientifico": "Rubus spp.",
+    "categoria": "Sem sintomas aparentes",
+    "nome_original_dataset": "healthy",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Não se aplica à classe saudável; aviso sobre limitações do modelo mantido."
+  },
+  "Soybean___healthy": {
+    "indice_classe": 24,
+    "classe_original": "Soybean___healthy",
+    "cultura": "Soja",
+    "nome": "Folha aparentemente saudável",
+    "tipo": "Saudável",
+    "agentes_associados": [],
+    "descricao": "A imagem foi classificada na categoria saudável do conjunto de treinamento. Isso não comprova a ausência de doenças ou pragas.",
+    "sintomas": [
+      "A classe saudável representa folhas com aparência compatível com ausência de sintomas visíveis."
+    ],
+    "condicoes_favoraveis": [],
+    "disseminacao": "Não se aplica.",
+    "prevencao": [
+      "Monitorar regularmente a planta.",
+      "Manter irrigação e nutrição adequadas.",
+      "Investigar novos sintomas caso apareçam."
+    ],
+    "referencias": [],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação como saudável não exclui infecções latentes, doenças não contempladas ou problemas não visíveis na fotografia.",
+    "planta_nome": "Soja",
+    "nome_cientifico": "Glycine max",
+    "categoria": "Sem sintomas aparentes",
+    "nome_original_dataset": "healthy",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Não se aplica à classe saudável; aviso sobre limitações do modelo mantido."
+  },
+  "Squash___Powdery_mildew": {
+    "indice_classe": 25,
+    "classe_original": "Squash___Powdery_mildew",
+    "cultura": "Abóbora",
+    "nome": "Oídio da abóbora",
+    "tipo": "Fungo",
+    "agentes_associados": [
+      "Podosphaera xanthii"
+    ],
+    "descricao": "Doença caracterizada pelo crescimento superficial do fungo nas folhas.",
+    "sintomas": [
+      "Manchas brancas pulverulentas.",
+      "Amarelecimento.",
+      "Secamento prematuro das folhas."
+    ],
+    "condicoes_favoraveis": [
+      "Vegetação densa",
+      "Condições favoráveis ao fungo"
+    ],
+    "disseminacao": "Esporos dispersos pelo vento.",
+    "prevencao": [
+      "Utilizar cultivares resistentes.",
+      "Manter espaçamento adequado.",
+      "Monitorar as folhas regularmente."
+    ],
+    "referencias": [
+      "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/powdery-mildew-of-cucurbits"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Abóbora",
+    "nome_cientifico": "Cucurbita spp.",
+    "categoria": "Doença fúngica",
+    "nome_original_dataset": "Powdery mildew",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Strawberry___Leaf_scorch": {
+    "indice_classe": 26,
+    "classe_original": "Strawberry___Leaf_scorch",
+    "cultura": "Morangueiro",
+    "nome": "Mancha-de-diplocarpon",
+    "tipo": "Fungo",
+    "agentes_associados": [
+      "Diplocarpon earlianum"
+    ],
+    "descricao": "Doença que provoca lesões foliares e pode reduzir o vigor da planta.",
+    "sintomas": [
+      "Pequenas manchas arroxeadas.",
+      "União de lesões.",
+      "Aspecto de queimadura foliar."
+    ],
+    "condicoes_favoraveis": [
+      "Umidade",
+      "Molhamento foliar"
+    ],
+    "disseminacao": "Esporos provenientes de tecidos infectados.",
+    "prevencao": [
+      "Utilizar mudas sadias.",
+      "Melhorar a ventilação.",
+      "Evitar molhamento prolongado das folhas."
+    ],
+    "referencias": [
+      "https://content.ces.ncsu.edu/leaf-scorch-of-strawberry",
+      "https://sistemasdeproducao.cnptia.embrapa.br/FontesHTML/Morango/MesaSerraGaucha/doencas.htm"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Morangueiro",
+    "nome_cientifico": "Fragaria spp.",
+    "categoria": "Doença fúngica",
+    "nome_original_dataset": "Leaf scorch",
+    "nomes_alternativos": [
+      "Queima foliar (leaf scorch)"
+    ],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [
+      "https://sistemasdeproducao.cnptia.embrapa.br/FontesHTML/Morango/MesaSerraGaucha/doencas.htm"
+    ],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Strawberry___healthy": {
+    "indice_classe": 27,
+    "classe_original": "Strawberry___healthy",
+    "cultura": "Morangueiro",
+    "nome": "Folha aparentemente saudável",
+    "tipo": "Saudável",
+    "agentes_associados": [],
+    "descricao": "A imagem foi classificada na categoria saudável do conjunto de treinamento. Isso não comprova a ausência de doenças ou pragas.",
+    "sintomas": [
+      "A classe saudável representa folhas com aparência compatível com ausência de sintomas visíveis."
+    ],
+    "condicoes_favoraveis": [],
+    "disseminacao": "Não se aplica.",
+    "prevencao": [
+      "Monitorar regularmente a planta.",
+      "Manter irrigação e nutrição adequadas.",
+      "Investigar novos sintomas caso apareçam."
+    ],
+    "referencias": [],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação como saudável não exclui infecções latentes, doenças não contempladas ou problemas não visíveis na fotografia.",
+    "planta_nome": "Morangueiro",
+    "nome_cientifico": "Fragaria spp.",
+    "categoria": "Sem sintomas aparentes",
+    "nome_original_dataset": "healthy",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Não se aplica à classe saudável; aviso sobre limitações do modelo mantido."
+  },
+  "Tomato___Bacterial_spot": {
+    "indice_classe": 28,
+    "classe_original": "Tomato___Bacterial_spot",
+    "cultura": "Tomateiro",
+    "nome": "Mancha bacteriana do tomateiro",
+    "tipo": "Bactéria",
+    "agentes_associados": [
+      "Xanthomonas spp."
+    ],
+    "descricao": "Doença bacteriana capaz de afetar folhas e frutos.",
+    "sintomas": [
+      "Pequenas manchas escuras.",
+      "Lesões foliares necróticas.",
+      "Manchas e lesões nos frutos."
+    ],
+    "condicoes_favoraveis": [
+      "Calor",
+      "Umidade elevada"
+    ],
+    "disseminacao": "Sementes, mudas, respingos de água e contato com plantas infectadas.",
+    "prevencao": [
+      "Utilizar sementes e mudas sadias.",
+      "Evitar molhamento foliar.",
+      "Higienizar ferramentas."
+    ],
+    "referencias": [
+      "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/bacterial-spot-of-tomato-and-pepper"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Tomateiro",
+    "nome_cientifico": "Solanum lycopersicum",
+    "categoria": "Doença bacteriana",
+    "nome_original_dataset": "Bacterial spot",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Tomato___Early_blight": {
+    "indice_classe": 29,
+    "classe_original": "Tomato___Early_blight",
+    "cultura": "Tomateiro",
+    "nome": "Mancha-de-alternária do tomateiro",
+    "tipo": "Fungo",
+    "agentes_associados": [
+      "Alternaria spp. (incluindo Alternaria linariae)"
+    ],
+    "descricao": "Doença fúngica que provoca lesões foliares necróticas.",
+    "sintomas": [
+      "Manchas marrons com anéis concêntricos.",
+      "Amarelecimento ao redor das lesões.",
+      "Sintomas frequentes em folhas mais velhas."
+    ],
+    "condicoes_favoraveis": [
+      "Umidade",
+      "Temperaturas moderadas a elevadas"
+    ],
+    "disseminacao": "Esporos, resíduos infectados e respingos.",
+    "prevencao": [
+      "Realizar rotação de culturas.",
+      "Utilizar material propagativo sadio.",
+      "Evitar molhamento prolongado das folhas."
+    ],
+    "referencias": [
+      "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato",
+      "https://www.embrapa.br/en/web/agencia-de-informacao-tecnologica/cultivos/tomate/producao/doencas-e-pragas/doencas/fungo/pinta-preta",
+      "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1149470/1/Producao-Integrada-Tomate-Tutorado-Modulo-3-Apostila-compressed.pdf#page=144"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Tomateiro",
+    "nome_cientifico": "Solanum lycopersicum",
+    "categoria": "Doença fúngica",
+    "nome_original_dataset": "Early blight",
+    "nomes_alternativos": [
+      "Pinta-preta"
+    ],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [
+      "https://www.embrapa.br/en/web/agencia-de-informacao-tecnologica/cultivos/tomate/producao/doencas-e-pragas/doencas/fungo/pinta-preta",
+      "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1149470/1/Producao-Integrada-Tomate-Tutorado-Modulo-3-Apostila-compressed.pdf#page=144"
+    ],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Tomato___Late_blight": {
+    "indice_classe": 30,
+    "classe_original": "Tomato___Late_blight",
+    "cultura": "Tomateiro",
+    "nome": "Requeima do tomateiro",
+    "tipo": "Oomiceto",
+    "agentes_associados": [
+      "Phytophthora infestans"
+    ],
+    "descricao": "Doença capaz de causar necrose extensa e rápido comprometimento da planta.",
+    "sintomas": [
+      "Lesões irregulares de aspecto úmido.",
+      "Manchas marrons ou escuras.",
+      "Crescimento esbranquiçado sob alta umidade."
+    ],
+    "condicoes_favoraveis": [
+      "Temperaturas amenas",
+      "Umidade elevada"
+    ],
+    "disseminacao": "Estruturas infecciosas dispersas pelo vento e material vegetal infectado.",
+    "prevencao": [
+      "Utilizar material propagativo sadio.",
+      "Monitorar períodos favoráveis à infecção.",
+      "Buscar orientação técnica rapidamente."
+    ],
+    "referencias": [
+      "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight",
+      "https://www.atermaisdigital.cnptia.embrapa.br/web/tomate-de-mesa/fungos-e-oomicetos"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Tomateiro",
+    "nome_cientifico": "Solanum lycopersicum",
+    "categoria": "Doença causada por oomiceto",
+    "nome_original_dataset": "Late blight",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [
+      "https://www.atermaisdigital.cnptia.embrapa.br/web/tomate-de-mesa/fungos-e-oomicetos"
+    ],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Tomato___Leaf_Mold": {
+    "indice_classe": 31,
+    "classe_original": "Tomato___Leaf_Mold",
+    "cultura": "Tomateiro",
+    "nome": "Mancha-de-cladospório",
+    "tipo": "Fungo",
+    "agentes_associados": [
+      "Passalora fulva (Fulvia fulva)"
+    ],
+    "descricao": "Doença frequentemente associada a ambientes protegidos e úmidos.",
+    "sintomas": [
+      "Manchas amareladas na face superior.",
+      "Crescimento verde-oliva na face inferior."
+    ],
+    "condicoes_favoraveis": [
+      "Umidade relativa elevada",
+      "Pouca ventilação"
+    ],
+    "disseminacao": "Esporos e material infectado.",
+    "prevencao": [
+      "Melhorar a ventilação.",
+      "Reduzir a umidade excessiva.",
+      "Utilizar cultivares resistentes."
+    ],
+    "referencias": [
+      "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/tomato-leaf-mold",
+      "https://www.atermaisdigital.cnptia.embrapa.br/web/tomate-de-mesa/fungos-e-oomicetos",
+      "https://www.atermaisdigital.cnptia.embrapa.br/web/controle-de-pragas/w/mancha-de-clasdoporium-fulvia-fulva-3"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Tomateiro",
+    "nome_cientifico": "Solanum lycopersicum",
+    "categoria": "Doença fúngica",
+    "nome_original_dataset": "Leaf Mold",
+    "nomes_alternativos": [
+      "Mofo foliar",
+      "Cladosporiose"
+    ],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [
+      "https://www.atermaisdigital.cnptia.embrapa.br/web/tomate-de-mesa/fungos-e-oomicetos",
+      "https://www.atermaisdigital.cnptia.embrapa.br/web/controle-de-pragas/w/mancha-de-clasdoporium-fulvia-fulva-3"
+    ],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "indice_classe": 32,
+    "classe_original": "Tomato___Septoria_leaf_spot",
+    "cultura": "Tomateiro",
+    "nome": "Septoriose do tomateiro",
+    "tipo": "Fungo",
+    "agentes_associados": [
+      "Septoria lycopersici"
+    ],
+    "descricao": "Doença foliar que frequentemente se inicia nas folhas inferiores.",
+    "sintomas": [
+      "Pequenas manchas circulares.",
+      "Centro claro e bordas escuras.",
+      "Pequenos pontos negros nas lesões."
+    ],
+    "condicoes_favoraveis": [
+      "Umidade",
+      "Molhamento foliar"
+    ],
+    "disseminacao": "Respingos de água e resíduos infectados.",
+    "prevencao": [
+      "Realizar rotação de culturas.",
+      "Evitar irrigação sobre as folhas.",
+      "Manejar resíduos infectados."
+    ],
+    "referencias": [
+      "https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato",
+      "https://www.atermaisdigital.cnptia.embrapa.br/web/tomate-de-mesa/fungos-e-oomicetos"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Tomateiro",
+    "nome_cientifico": "Solanum lycopersicum",
+    "categoria": "Doença fúngica",
+    "nome_original_dataset": "Septoria leaf spot",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [
+      "https://www.atermaisdigital.cnptia.embrapa.br/web/tomate-de-mesa/fungos-e-oomicetos"
+    ],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "indice_classe": 33,
+    "classe_original": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "cultura": "Tomateiro",
+    "nome": "Infestação por ácaro-rajado",
+    "tipo": "Ácaro",
+    "agentes_associados": [
+      "Tetranychus urticae"
+    ],
+    "descricao": "Praga que se alimenta do conteúdo das células vegetais.",
+    "sintomas": [
+      "Pontuações claras nas folhas.",
+      "Amarelecimento ou bronzeamento.",
+      "Presença de teias em infestações intensas."
+    ],
+    "condicoes_favoraveis": [
+      "Calor",
+      "Tempo seco"
+    ],
+    "disseminacao": "Deslocamento dos ácaros entre plantas.",
+    "prevencao": [
+      "Inspecionar a face inferior das folhas.",
+      "Preservar inimigos naturais.",
+      "Monitorar a população da praga."
+    ],
+    "referencias": [
+      "https://ipm.cahnr.uconn.edu/tomato-spider-mites/"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Tomateiro",
+    "nome_cientifico": "Solanum lycopersicum",
+    "categoria": "Infestação por praga",
+    "nome_original_dataset": "Spider mites Two-spotted spider mite",
+    "nomes_alternativos": [
+      "Ácaro-rajado"
+    ],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Tomato___Target_Spot": {
+    "indice_classe": 34,
+    "classe_original": "Tomato___Target_Spot",
+    "cultura": "Tomateiro",
+    "nome": "Mancha-alvo do tomateiro",
+    "tipo": "Fungo",
+    "agentes_associados": [
+      "Corynespora cassiicola"
+    ],
+    "descricao": "Doença fúngica capaz de provocar lesões em folhas e frutos.",
+    "sintomas": [
+      "Manchas marrons.",
+      "Lesões com padrão concentricamente zonado.",
+      "Necrose foliar."
+    ],
+    "condicoes_favoraveis": [
+      "Calor",
+      "Umidade elevada"
+    ],
+    "disseminacao": "Esporos provenientes de hospedeiros e tecidos infectados.",
+    "prevencao": [
+      "Monitorar sintomas.",
+      "Melhorar a ventilação.",
+      "Adotar manejo orientado por profissional."
+    ],
+    "referencias": [
+      "https://ask.ifas.ufl.edu/publication/pp351"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Tomateiro",
+    "nome_cientifico": "Solanum lycopersicum",
+    "categoria": "Doença fúngica",
+    "nome_original_dataset": "Target Spot",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "indice_classe": 35,
+    "classe_original": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "cultura": "Tomateiro",
+    "nome": "Vírus do enrolamento amarelo do tomateiro",
+    "tipo": "Vírus",
+    "agentes_associados": [
+      "Tomato yellow leaf curl virus (TYLCV)"
+    ],
+    "descricao": "Doença viral que compromete o crescimento e a produtividade do tomateiro.",
+    "sintomas": [
+      "Enrolamento das folhas para cima.",
+      "Amarelecimento das margens foliares.",
+      "Redução do crescimento."
+    ],
+    "condicoes_favoraveis": [
+      "Presença de moscas-brancas vetoras"
+    ],
+    "disseminacao": "Transmissão por moscas-brancas do complexo Bemisia tabaci.",
+    "prevencao": [
+      "Utilizar mudas sadias.",
+      "Monitorar moscas-brancas.",
+      "Utilizar cultivares resistentes quando disponíveis."
+    ],
+    "referencias": [
+      "https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/",
+      "https://www.legisweb.com.br/legislacao/?id=500488",
+      "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7739&cod_modulo=422&link=S&numeroAto=00001679&orgao=SDA%2FMAPA&seqAto=000&tipo=POR&valorAno=2026"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "O TYLCV (Begomovirus coheni) está listado como praga quarentenária ausente no Brasil na Portaria SDA/MAPA nº 1.679, de 31/08/2026. Uma previsão por imagem não confirma a presença do vírus; outros problemas podem causar sintomas semelhantes. Em caso de suspeita, procure a defesa fitossanitária ou assistência técnica especializada.",
+    "planta_nome": "Tomateiro",
+    "nome_cientifico": "Solanum lycopersicum",
+    "categoria": "Doença viral",
+    "nome_original_dataset": "Tomato Yellow Leaf Curl Virus",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [
+      "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7739&cod_modulo=422&link=S&numeroAto=00001679&orgao=SDA%2FMAPA&seqAto=000&tipo=POR&valorAno=2026"
+    ],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "indice_classe": 36,
+    "classe_original": "Tomato___Tomato_mosaic_virus",
+    "cultura": "Tomateiro",
+    "nome": "Mosaico do tomateiro",
+    "tipo": "Vírus",
+    "agentes_associados": [
+      "Tomato mosaic virus (ToMV)"
+    ],
+    "descricao": "Doença viral que pode alterar a coloração e o desenvolvimento foliar.",
+    "sintomas": [
+      "Padrão de mosaico verde-claro e verde-escuro.",
+      "Deformação das folhas.",
+      "Redução do vigor."
+    ],
+    "condicoes_favoraveis": [
+      "Contato com material contaminado"
+    ],
+    "disseminacao": "Transmissão mecânica, ferramentas e sementes contaminadas.",
+    "prevencao": [
+      "Utilizar sementes sadias.",
+      "Higienizar mãos e ferramentas.",
+      "Utilizar cultivares resistentes."
+    ],
+    "referencias": [
+      "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/tomato-viruses"
+    ],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação por imagem representa uma hipótese. O agente causador não foi confirmado por exames fitopatológicos ou laboratoriais.",
+    "planta_nome": "Tomateiro",
+    "nome_cientifico": "Solanum lycopersicum",
+    "categoria": "Doença viral",
+    "nome_original_dataset": "Tomato mosaic virus",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Fontes indicadas consultadas para pontos específicos; demais links herdados não foram verificados individualmente."
+  },
+  "Tomato___healthy": {
+    "indice_classe": 37,
+    "classe_original": "Tomato___healthy",
+    "cultura": "Tomateiro",
+    "nome": "Folha aparentemente saudável",
+    "tipo": "Saudável",
+    "agentes_associados": [],
+    "descricao": "A imagem foi classificada na categoria saudável do conjunto de treinamento. Isso não comprova a ausência de doenças ou pragas.",
+    "sintomas": [
+      "A classe saudável representa folhas com aparência compatível com ausência de sintomas visíveis."
+    ],
+    "condicoes_favoraveis": [],
+    "disseminacao": "Não se aplica.",
+    "prevencao": [
+      "Monitorar regularmente a planta.",
+      "Manter irrigação e nutrição adequadas.",
+      "Investigar novos sintomas caso apareçam."
+    ],
+    "referencias": [],
+    "data_consulta": "2026-12-05",
+    "aviso": "A classificação como saudável não exclui infecções latentes, doenças não contempladas ou problemas não visíveis na fotografia.",
+    "planta_nome": "Tomateiro",
+    "nome_cientifico": "Solanum lycopersicum",
+    "categoria": "Sem sintomas aparentes",
+    "nome_original_dataset": "healthy",
+    "nomes_alternativos": [],
+    "status_revisao": "Nomenclatura e apresentação revisadas; validação fitopatológica especializada pendente.",
+    "nota_taxonomica": "Taxonomia de referência da categoria de planta do conjunto de treinamento; a espécie não foi confirmada por exame botânico.",
+    "data_revisao": "2026-12-05",
+    "referencias_verificadas_nesta_revisao": [],
+    "status_referencias": "Não se aplica à classe saudável; aviso sobre limitações do modelo mantido."
+  }
+}
