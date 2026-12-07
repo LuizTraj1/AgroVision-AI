@@ -1,8 +1,11 @@
 import argparse
 from pathlib import Path
+from pickle import UnpicklingError
+from threading import Lock
 
 import torch
 from torch import nn
+from torch.torch_version import TorchVersion
 from torchvision import models, transforms
 from PIL import Image, ImageOps
 
@@ -14,6 +17,7 @@ from PIL import Image, ImageOps
 RAIZ = Path(__file__).resolve().parents[1]
 
 DIRETORIO_MODELOS = RAIZ / "results" / "experimentos"
+_LOCK_CHECKPOINT = Lock()
 
 EXPERIMENTOS = {
     "E1": "baseline",
@@ -50,6 +54,24 @@ TRANSFORMACAO = transforms.Compose([
 # CARREGAMENTO DO MODELO
 # =====================================================
 
+def carregar_checkpoint_confiavel(caminho):
+    """Carrega um checkpoint original da aplicação em CPU."""
+    safe_globals = getattr(torch.serialization, "safe_globals", None)
+    if safe_globals is not None:
+        # Evita sobreposição de contextos na lista compartilhada do PyTorch.
+        with _LOCK_CHECKPOINT, safe_globals([TorchVersion]):
+            return torch.load(caminho, map_location="cpu", weights_only=True)
+
+    try:
+        return torch.load(caminho, map_location="cpu", weights_only=True)
+    except UnpicklingError as erro:
+        if not str(erro).endswith("Unsupported class torch.torch_version.TorchVersion"):
+            raise
+
+    # PyTorch 2.0.1 não oferece safe_globals. Use somente arquivos originais.
+    return torch.load(caminho, map_location="cpu", weights_only=False)
+
+
 def carregar_modelo(experimento, semente, dispositivo):
 
     if experimento not in EXPERIMENTOS:
@@ -71,11 +93,7 @@ def carregar_modelo(experimento, semente, dispositivo):
             f"Checkpoint nao encontrado: {caminho}"
         )
 
-    # Utilizar somente checkpoints proprios e confiaveis.
-    checkpoint = torch.load(
-        caminho,
-        map_location="cpu"
-    )
+    checkpoint = carregar_checkpoint_confiavel(caminho)
 
     classes = checkpoint["classes"]
 

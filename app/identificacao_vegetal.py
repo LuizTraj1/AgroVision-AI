@@ -5,7 +5,7 @@ import torch
 from torch import nn
 from torchvision import models
 
-from app.inferencia import preparar_imagem
+from app.inferencia import carregar_checkpoint_confiavel, preparar_imagem
 
 from app.diagnostico import (
     carregar_base,
@@ -131,13 +131,7 @@ def carregar_identificador(semente, dispositivo):
 
     validar_classes_vegetais(config["classes"])
 
-    # Carregar exclusivamente checkpoints
-    # produzidos pelo nosso treinamento.
-
-    checkpoint = torch.load(
-        caminho,
-        map_location="cpu"
-    )
+    checkpoint = carregar_checkpoint_confiavel(caminho)
 
     classes = list(checkpoint["classes"])
 
