@@ -74,3 +74,9 @@ Thumbs.db
 # Versoes intermediarias da base fitopatologica
 /knowledge/doencas_revisao.json
 /knowledge/doencas_revisada_v2.json
+
+# Transporte local e resultados brutos da rodada final
+*.tar.gz.sha256
+/e4-avaliacao-final.patch
+/e4-r03-final50.patch
+/analise_r03/

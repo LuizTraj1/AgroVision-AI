@@ -130,3 +130,14 @@ está sujeita à mudança de domínio.
 
 O AgroVision AI é um protótipo acadêmico experimental,
 não um sistema de diagnóstico agronômico validado.
+
+## Encerramento da otimização do E4
+
+[e4_encerramento_seed42](e4_encerramento_seed42/) contém as tabelas, figuras e hashes da comparação entre E4 histórico de 10 e 20 épocas e os dois braços contínuos de 50 épocas. A avaliação foi feita com a semente 42. A comparação externa é exploratória. Os resultados históricos acima pertencem aos respectivos protocolos originais.
+
+- `resumo_treino.csv` e `curvas_treino.csv` registram métricas de treino e validação.
+- `metricas.csv`, `gaps.csv` e `comparacao_historica.csv` descrevem desempenho e diferenças por cenário.
+- `matrizes_confusao.csv` preserva as 38 classes de saída e `calibracao_10_bins.csv` registra suporte, confiança e acurácia por intervalo.
+- `proveniencia.json` registra a semente e os hashes dos manifestos. `SHA256SUMS` verifica a integridade dos artefatos publicados.
+
+A metodologia e as limitações estão no [guia de avaliação final](../docs/AVALIACAO_FINAL_E4.md).

@@ -97,6 +97,21 @@ e probabilidades previamente geradas.
 Esses comandos exigem os arquivos intermediários
 produzidos pelas etapas anteriores.
 
+### Reprodução da etapa final do E4
+
+A etapa de otimização está encerrada. As referências aqui registram os comandos usados para reproduzir suas etapas em um ambiente autorizado. A R02 fornece o [treinador recuperável](TREINAMENTO_E4_OTIMIZADO.md). A [R03](OTIMIZACAO_E4_R03.md) fornece as ablações e a extensão contínua. Os perfis disponíveis incluem hipóteses que não foram executadas. O [contraste final](E4_FINAL_50_EPOCAS.md) documenta a origem comum, a transição na época 21 e a [avaliação final](AVALIACAO_FINAL_E4.md).
+
+Os scripts Slurm recentes são executados a partir da raiz do projeto. Ative o ambiente histórico antes de submeter. O job usa `python` do ambiente ativo ou o interpretador selecionado por `AGROVISION_PYTHON`. Informe a partição aprovada pelo ambiente de execução nas opções de `sbatch`, quando necessário.
+
+Para conferir os resultados publicados e rodar os testes automatizados sem acessar o acervo experimental:
+
+```bash
+(cd scientific_results/e4_encerramento_seed42 && sha256sum -c SHA256SUMS)
+OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m unittest discover -s tests -v
+```
+
+Os testes de integração sintética usam PyTorch, NumPy, torchvision e Pillow. O teste de gráficos usa matplotlib. Para reproduzir as predições, são necessários os checkpoints e dados listados no guia da avaliação final. Os CSVs públicos permitem conferir as métricas agregadas sem executar inferência.
+
 ## 6. Execução da aplicação Web
 
 A interface foi desenvolvida com Streamlit.

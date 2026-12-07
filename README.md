@@ -257,10 +257,36 @@ F1 macro global de 42,05% no cenário externo A.
 A investigação é exploratória e não substitui
 os resultados principais.
 
-Total de modelos treinados no projeto: 18.
+O protocolo original e seu complemento totalizaram 18 modelos.
 
 Documentação completa:
 [Experimento de 20 épocas](docs/EXPERIMENTO_20_EPOCAS.md).
+
+### 8.6 Encerramento da otimização do E4
+
+A R02 comparou taxa fixa, aquecimento do classificador e descongelamento progressivo com 10 épocas e semente 42. O controle foi adotado como referência operacional pelo F1 macro de validação. A R03 continuou esse controle até a época 20 e, a partir do mesmo checkpoint, estendeu dois braços até 50 épocas. Ambos herdaram pesos, otimizador, estados aleatórios e histórico. A partir da época 21, um braço manteve as taxas fixas e o outro passou a usar ReduceLROnPlateau monitorando o F1 macro de validação. A avaliação usou os checkpoints escolhidos por essa métrica: época 50 no Controle e 45 no Plateau.
+
+| Modelo | F1 interno completo | F1 externo A | F1 externo B | F1 externo C |
+|---|---:|---:|---:|---:|
+| E4 histórico 10 | 98,4421% | 36,4432% | 31,6037% | 30,7967% |
+| E4 histórico 20 | 98,3152% | 34,0252% | 30,6449% | 30,3193% |
+| Controle 50 | 98,9459% | 34,1963% | 29,6522% | 28,9790% |
+| Plateau 50 | 99,0040% | 36,0813% | 36,5059% | 29,8846% |
+
+| Modelo | ECE externo A | ECE externo B | ECE externo C |
+|---|---:|---:|---:|
+| E4 histórico 10 | 48,2131% | 48,5450% | 44,8898% |
+| E4 histórico 20 | 52,1469% | 53,1064% | 51,9080% |
+| Controle 50 | 60,0485% | 61,6136% | 60,1833% |
+| Plateau 50 | 55,8988% | 53,3330% | 58,2342% |
+
+O treinamento prolongado melhorou o F1 interno completo, sem melhoria consistente da generalização externa. O ReduceLROnPlateau elevou o F1 externo nos três cenários frente ao Controle 50 e superou o E4 histórico de 10 épocas no cenário B. Os resultados de A e C e os gaps entre domínios mostram que a mudança de domínio persiste. O ECE, calculado em dez intervalos, aumentou nos três cenários externos para ambos os braços de 50 épocas frente ao E4 histórico de 10 épocas.
+
+A otimização final utilizou somente a semente 42. A avaliação externa é exploratória, usa um teste já analisado e reúne cenários sobrepostos. O Controle 50 foi selecionado provisoriamente pelo F1 macro de validação. Os modelos dos aplicativos permanecem inalterados.
+
+![Comparação de generalização e calibração no PlantDoc](scientific_results/e4_encerramento_seed42/generalizacao_calibracao.png)
+
+[Protocolo final](docs/E4_FINAL_50_EPOCAS.md) · [Avaliação final](docs/AVALIACAO_FINAL_E4.md) · [Tabelas e gráficos](scientific_results/e4_encerramento_seed42/) · [Reprodução](docs/REPRODUCAO.md)
 
 ## 9. Aplicação AgroVision AI
 
@@ -288,7 +314,9 @@ ou confirmações de lesões.
     ├── app/                 # Interface Web e API
     ├── mobile/              # Aplicativo Flutter para Android
     ├── src/                 # Pipeline experimental
-    ├── jobs/                # Scripts Slurm do E5
+    ├── configs/             # Configurações R02 e R03
+    ├── jobs/                # Scripts Slurm
+    ├── tests/               # Testes automatizados
     ├── slurm/               # Scripts de avaliação
     ├── knowledge/           # Base de conhecimento
     ├── scientific_results/  # Métricas e gráficos
@@ -297,8 +325,7 @@ ou confirmações de lesões.
 Os datasets, checkpoints e resultados experimentais
 completos permanecem separados do código-fonte.
 
-A documentação de reprodução e os demais componentes
-serão organizados antes da entrega acadêmica final.
+As instruções estão no [guia de reprodução](docs/REPRODUCAO.md).
 
 ## 11. Limitações
 
