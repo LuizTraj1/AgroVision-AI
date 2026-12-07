@@ -132,7 +132,7 @@ Foram treinados 15 modelos ao todo.
 
 ### Configuração experimental
 
-- Épocas: 10.
+- Épocas: 50.
 - Batch size: 32.
 - Resolução de entrada: 224 x 224 pixels.
 - Otimizador: Adam.
