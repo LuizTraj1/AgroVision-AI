@@ -130,7 +130,7 @@ As seções 8.1 a 8.4 apresentam o protocolo principal. As seções 8.5 e 8.6 ap
 
 ### Configuração do protocolo principal
 
-- Épocas: 50.
+- Épocas: 10 no protocolo principal; 20 e 50 nos experimentos complementares.
 - Batch size: 32.
 - Resolução de entrada: 224 x 224 pixels.
 - Otimizador: Adam.
