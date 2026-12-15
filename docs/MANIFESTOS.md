@@ -5,7 +5,7 @@ de treinamento, validação e teste do AgroVision AI.
 
 O pacote de reprodução contém:
 
-- Manifestos de classificação foliar.
+- Manifestos para a classificação de doenças e folhas saudáveis.
 - Manifestos de identificação vegetal.
 - Manifestos de avaliação interna e externa.
 - Agrupamentos de imagens do PlantVillage.

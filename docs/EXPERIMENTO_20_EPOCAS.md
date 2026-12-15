@@ -102,7 +102,7 @@ e ao conjunto externo previamente analisado.
 Job de avaliação: 2318539.
 Estado: COMPLETED.
 
-## Avaliação dos classificadores foliares
+## Classificação de doenças e folhas saudáveis
 
 ### F1 macro — cenário externo A
 
@@ -146,10 +146,10 @@ do comportamento de calibração.
 
 ## Classificação hierárquica
 
-Foram avaliadas 24 combinações, considerando dois
-classificadores foliares, duas durações de treinamento
-foliar, duas durações de treinamento do identificador
-vegetal e três cenários externos.
+Foram avaliadas 24 combinações em três cenários externos. Para cada
+um dos dois classificadores de imagens de folhas, a análise cruzou
+as duas durações de treino do classificador com as duas do
+identificador vegetal.
 
 ### F1 macro global (%)
 
@@ -164,7 +164,7 @@ vegetal e três cenários externos.
 | E4-20 + E5-10 | 36.2675 | 34.4480 | 34.0303 |
 | E4-20 + E5-20 | 42.0454 | 39.8868 | 37.1071 |
 
-Em cada par da tabela com o mesmo classificador foliar, o F1 macro observado foi maior com o E5 de 20 épocas.
+O F1 macro foi maior com o E5 de 20 épocas em todos os pares em que variou apenas o tempo de treino do identificador.
 
 ## Avaliação seletiva — cenário externo A
 
@@ -179,11 +179,9 @@ Em cada par da tabela com o mesmo classificador foliar, o F1 macro observado foi
 | E4-20 + E5-10 | 36.27 | 53.01 | 34.09 | 15/44 |
 | E4-20 + E5-20 | 42.05 | 46.99 | 41.03 | 16/39 |
 
-A combinação E4-20 + E5-20 apresentou o maior F1
-macro global no cenário A.
-
-Entretanto, a combinação E4-10 + E5-20 apresentou
-a maior quantidade de previsões corretas aceitas.
+A combinação E4-20 + E5-20 obteve o maior F1 macro global no cenário A.
+Já a combinação E4-10 + E5-20 teve o maior número de acertos entre as
+previsões aceitas.
 
 As métricas globais incluem as classes candidatas
 sinalizadas como inconclusivas.

@@ -16,24 +16,26 @@
 
 ## 1. Apresentação
 
-O AgroVision AI é um projeto acadêmico de visão computacional
-aplicado à identificação de plantas e à classificação de condições
-foliares por meio de redes neurais convolucionais.
+O AgroVision AI é um projeto acadêmico de visão computacional que usa
+redes neurais convolucionais para identificar grupos vegetais e
+classificar imagens de folhas. A classificação abrange tanto doenças
+em plantas quanto folhas saudáveis.
 
-O projeto investiga a capacidade de generalização de modelos
-treinados em imagens obtidas em condições controladas quando
-aplicados a imagens provenientes de ambientes heterogêneos.
+O treinamento e o teste interno usam conjuntos distintos de imagens
+do PlantVillage, obtidas principalmente em condições controladas.
+Para avaliar a generalização, o estudo compara o desempenho dos modelos
+nesse teste com o desempenho no PlantDoc, que reúne imagens capturadas
+em ambientes mais variados.
 
-Além da investigação experimental, foi desenvolvido um protótipo
-de auxílio ao diagnóstico vegetal, composto por interface Web,
-aplicativo Android, API de inferência e mecanismos de
-explicabilidade visual.
+O projeto também inclui um protótipo de auxílio ao diagnóstico vegetal
+com interface web, aplicativo Android, API de inferência e mapas
+Grad-CAM para visualizar as regiões que influenciam as previsões.
 
 ## 2. Pergunta de pesquisa
 
-Até que ponto modelos de aprendizado profundo treinados em imagens
-controladas conseguem generalizar para imagens de plantas obtidas
-em condições mais próximas das encontradas no mundo real?
+Até que ponto modelos de aprendizado profundo treinados com imagens
+obtidas em condições controladas mantêm seu desempenho ao classificar
+imagens de plantas em ambientes mais próximos aos de campo?
 
 ## 3. Objetivos
 
@@ -49,8 +51,8 @@ em condições mais próximas das encontradas no mundo real?
 
 ### PlantVillage
 
-- 54.305 imagens.
-- 38 classes de condições foliares.
+- 54.305 imagens de folhas.
+- 38 classes que combinam o grupo vegetal com uma doença ou com a indicação de folha saudável.
 - 14 grupos vegetais.
 - Imagens predominantemente obtidas em condições controladas.
 
@@ -101,9 +103,9 @@ A avaliação externa foi organizada em três cenários:
 | B | 113 | Correspondências ampliadas |
 | C | 222 | Conjunto externo após auditoria |
 
-O cenário A constitui a avaliação externa principal dos classificadores foliares E1–E4.
-Os cenários B e C são análises complementares,
-com maior incerteza de correspondência semântica.
+O cenário A é a principal referência para a avaliação externa dos modelos E1–E4.
+Os cenários B e C complementam a análise, mas há mais incerteza
+na correspondência entre os rótulos dos dois conjuntos de dados.
 
 ## 6. Arquitetura e experimentos
 
@@ -122,7 +124,7 @@ com pesos inicializados a partir do ImageNet.
 
 | Protocolo | Tarefa e duração | Sementes | Como ler os resultados |
 |---|---|---|---|
-| Principal E1–E5 | E1–E4 classificam 38 condições foliares. E5 identifica 14 grupos vegetais. Cada treino tem 10 épocas. | 42, 123 e 2026 | 15 modelos. Média e desvio-padrão amostral por tarefa e configuração. |
+| Principal E1–E5 | E1–E4 classificam imagens de folhas em 38 classes. E5 identifica 14 grupos vegetais. Cada treino tem 10 épocas. | 42, 123 e 2026 | 15 modelos. Média e desvio-padrão amostral por tarefa e configuração. |
 | Complemento de 20 épocas | E1, E4 e E5 treinados novamente desde os pesos ImageNet | 42 | Comparação com a execução de 10 épocas da mesma semente. |
 | Otimização exploratória do E4 | R02 até 10 épocas, extensão R03 do controle até a época 20 e dois braços contínuos até 50 | 42 | Comparação descritiva. Controle 50 e Plateau 50 compartilham as primeiras 20 épocas. |
 
@@ -188,11 +190,11 @@ O gap de F1 macro foi de 51,6070 ± 1,2424 p.p. [Avaliações E5 por semente](sc
 
 Foram comparadas três abordagens:
 
-1. Classificação direta das 38 condições foliares.
-2. Identificação vegetal automática pelo E5 seguida
-   de restrição das classes candidatas.
-3. Classificação condicionada ao grupo vegetal verdadeiro
-   (referência experimental Oracle).
+1. Na classificação direta, o modelo escolhe entre as 38 classes.
+2. Na classificação hierárquica, o modelo escolhe apenas entre as classes
+   do grupo vegetal identificado pelo E5.
+3. Na referência experimental Oracle, a escolha se limita às classes
+   do grupo vegetal verdadeiro.
 
 F1 macro global no cenário externo A original (83 imagens, 11 classes), em porcentagem (média ± DP das três sementes, 10 épocas).
 
@@ -304,15 +306,14 @@ O protótipo oferece:
 - Classificação direta.
 - Seleção manual da planta.
 - Identificação automática pelo E5.
-- Comparação dos quatro experimentos foliares.
+- Comparação das previsões dos quatro classificadores.
 - Visualização Grad-CAM.
 - Informações fitopatológicas de referência.
 - Avisos de resultados inconclusivos.
 - Exportação de relatórios PDF na interface Web.
 
-Os mapas Grad-CAM representam regiões relevantes para
-a classificação da rede neural, não segmentações
-ou confirmações de lesões.
+Os mapas Grad-CAM destacam as regiões da imagem que influenciam
+a classificação. Eles não delimitam nem confirmam lesões.
 
 ## 10. Estrutura do projeto
 
@@ -352,13 +353,12 @@ e não deve fundamentar isoladamente decisões de tratamento.
 
 ## 12. Conclusão
 
-Os resultados demonstram que modelos com desempenho elevado
-em condições controladas podem apresentar queda de F1 macro no conjunto externo avaliado.
+Os modelos tiveram desempenho elevado em condições controladas,
+mas o F1 macro caiu no conjunto externo avaliado.
 
-O conhecimento prévio do grupo vegetal pode contribuir
-para a classificação de condições foliares. Entretanto,
-a identificação automática também está sujeita à mudança
-de domínio e pode introduzir novos erros.
+Conhecer o grupo vegetal pode ajudar o modelo a classificar as imagens
+de folhas. A identificação automática do grupo também está sujeita
+à mudança de domínio e pode introduzir erros na classificação.
 
 A generalização, a calibração e a qualidade dos dados
 são aspectos fundamentais para o desenvolvimento de

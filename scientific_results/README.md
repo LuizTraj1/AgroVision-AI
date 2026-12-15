@@ -36,9 +36,9 @@ com verificação de integridade por SHA-256.
 - Experimentos: E1, E2, E3, E4 e E5.
 - Sementes: 42, 123 e 2026.
 - Modelos deste protocolo: 15.
-- Modelos de classificação foliar: 12.
+- Classificadores de doenças e folhas saudáveis: 12.
 - Identificadores vegetais: 3.
-- Previsões foliares avaliadas: 100.392.
+- Previsões avaliadas na classificação de imagens de folhas: 100.392.
 - Previsões de identificação vegetal: 25.098.
 - Avaliações hierárquicas individuais: 360.
 - Estatísticas hierárquicas agregadas: 120.
@@ -66,7 +66,7 @@ com maior incerteza semântica.
 
 ## 5. Principais resultados
 
-### Classificação foliar — E1–E4
+### Classificação de doenças e folhas saudáveis — E1–E4
 
 F1 macro (%) e gap A (p.p.), média ± desvio-padrão amostral das três sementes.
 
@@ -133,7 +133,9 @@ No cenário A, 83 imagens representam 11 classes. Cada acerto líquido equivale 
 
 ## 8. Conclusão
 
-O F1 macro dos quatro classificadores foliares foi menor no PlantDoc A que no subconjunto correspondente do PlantVillage. O ganho médio do Oracle sobre o direto persistiu nos quatro modelos após o filtro. O Oracle usa o grupo verdadeiro e representa um cenário idealizado. O modo hierárquico depende de o E5 identificar a planta. A exclusão muda a composição das classes e pode alterar seus falsos positivos. A variação do F1 macro não é diretamente decomponível pela contagem de imagens removidas. [Auditoria do Oracle e limitações](../docs/AUDITORIA_ORACLE_A.md)
+No cenário A, os quatro classificadores tiveram F1 macro menor no PlantDoc do que no subconjunto correspondente do PlantVillage. Mesmo após a exclusão dos grupos unitários, o Oracle manteve um ganho médio sobre a classificação direta nos quatro modelos. O Oracle representa um cenário idealizado em que o grupo vegetal verdadeiro é conhecido. Na classificação hierárquica, o E5 precisa identificar esse grupo.
+
+A exclusão muda a composição das classes e pode alterar o número de falsos positivos por classe. Por isso, a contagem de imagens removidas, por si só, não explica a variação do F1 macro. [Auditoria do Oracle e limitações](../docs/AUDITORIA_ORACLE_A.md)
 
 ## Encerramento da otimização do E4
 

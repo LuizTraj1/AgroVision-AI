@@ -2,7 +2,7 @@
 
 ## Alcance da verificação
 
-O protocolo auditado é o de 10 épocas, com E1–E4 e E5 nas sementes 42, 123 e 2026. O cenário original contém 83 imagens e 11 classes de referência. O filtro exclui uma imagem somente quando o grupo vegetal verdadeiro tem uma única condição entre as 38 classes do PlantVillage. A identificação correta de um grupo unitário determina a condição foliar antes de o classificador distinguir sintomas.
+O protocolo auditado é o de 10 épocas, com E1–E4 e E5 nas sementes 42, 123 e 2026. O cenário original contém 83 imagens e 11 classes de referência. O filtro exclui uma imagem somente quando o grupo vegetal verdadeiro corresponde a uma única classe entre as 38 do PlantVillage. Nesses casos, conhecer o grupo basta para determinar a classe, sem que o modelo precise distinguir sintomas nas folhas.
 
 A auditoria com o manifesto e as previsões originais reproduziu **36 de 36 avaliações** de acurácia e F1 macro. Das 83 imagens, **6 eram acertos automáticos do Oracle (7,2289%)**, todas de abóbora. Após a exclusão, o ganho médio de F1 macro do Oracle sobre o direto permaneceu positivo em E1–E4. O recorte é uma análise de sensibilidade do teste original. [Validação](../scientific_results/auditoria_oracle_A/validacao_original.csv) · [Resumo e hashes das entradas](../scientific_results/auditoria_oracle_A/auditoria.json)
 

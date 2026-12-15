@@ -9,7 +9,9 @@ Os dois checkpoints usam a mesma raiz:
 
 ## Entradas e saídas
 
-A inferência usa o avaliador parametrizável R02, com batch 32, pré-processamento histórico e saída irrestrita de 38 classes. Uma opção acrescenta `probabilidades_json` na mesma ordem e formato do exportador histórico. Cada modelo passa uma vez pelo PlantVillage completo e uma vez pelo PlantDoc limpo. As predições individuais são armazenadas em quatro diretórios exclusivos sob `results/avaliacoes_e4_otimizado/`. Elas são suficientes como entrada foliar para uma futura análise hierárquica, que também exigirá as predições vegetais correspondentes.
+A inferência usa o avaliador parametrizável R02, com batch 32, pré-processamento histórico e saída irrestrita de 38 classes. Uma opção acrescenta `probabilidades_json` na mesma ordem e no mesmo formato do exportador histórico. Cada modelo passa uma vez pelo PlantVillage completo e uma vez pelo PlantDoc limpo.
+
+O avaliador armazena as previsões individuais em quatro diretórios exclusivos dentro de `results/avaliacoes_e4_otimizado/`. Para uma futura análise hierárquica, será preciso combinar essas previsões com as do identificador de grupo vegetal para as mesmas imagens.
 
 | Cenário | Imagens internas | Imagens externas | Classes de referência |
 |---|---:|---:|---:|
