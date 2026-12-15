@@ -1,12 +1,12 @@
 # Plano experimental de otimização do E4 e do E5
 
-> Registro do planejamento experimental. O projeto foi encerrado com a semente 42 e dois braços de 50 épocas. As propostas abaixo incluem técnicas que não foram executadas. Consulte o [protocolo final](E4_FINAL_50_EPOCAS.md) e os [resultados publicados](../scientific_results/e4_encerramento_seed42/).
+> Registro do planejamento experimental. A investigação exploratória R02/R03 do E4 foi encerrada com a semente 42 e dois braços contínuos de 50 épocas. O protocolo principal E1–E5 usou 10 épocas e as sementes 42, 123 e 2026. As propostas abaixo incluem técnicas que não foram executadas. Consulte o [protocolo final](E4_FINAL_50_EPOCAS.md) e os [resultados publicados](../scientific_results/e4_encerramento_seed42/).
 
 ## Perguntas e referências
 
 **E4, classificação foliar.** O ajuste fino progressivo e um aumento de dados mais representativo reduzem a dependência das condições de captura do PlantVillage? Priorizar E4 de 10 épocas como controle. Na semente 42, ir de 10 para 20 épocas elevou ligeiramente o F1 de validação, reduziu o F1 externo A de 36,44% para 34,03% e aumentou o ECE externo A de 48,21% para 52,15%. Manter E1 histórico como referência contextual.
 
-**E5, identificação vegetal.** O ganho de 20 épocas é consistente entre sementes e contribui para o diagnóstico hierárquico? Comparar orçamentos de 10 e 20 épocas com a mesma configuração, antes de atribuir ganhos a outras técnicas. A semente 42 melhorou de 47,72% para 50,69% em F1 externo e de 80,63% para 82,43% em top-3. Nos pares hierárquicos históricos, E4-10 + E5-20 teve 18 acertos aceitos no cenário A e E4-20 + E5-20 teve 16, apesar do maior F1 global do segundo. Reportar o efeito na identificação e também a relação entre acertos aceitos e cobertura. Fonte: [experimento complementar](EXPERIMENTO_20_EPOCAS.md).
+**E5, identificação vegetal.** O ganho de 20 épocas é consistente entre sementes e contribui para o diagnóstico hierárquico? Comparar orçamentos de 10 e 20 épocas com a mesma configuração, antes de atribuir ganhos a outras técnicas. Na semente 42, o F1 macro externo foi de 47,72% e 50,69%, e o top-3 foi de 80,63% e 82,43%, nas execuções de 10 e 20 épocas, respectivamente. Nos pares hierárquicos históricos, E4-10 + E5-20 teve 18 acertos aceitos no cenário A e E4-20 + E5-20 teve 16, apesar do maior F1 global do segundo. Reportar o efeito na identificação e também a relação entre acertos aceitos e cobertura. Fonte: [experimento complementar](EXPERIMENTO_20_EPOCAS.md).
 
 ## Dados de desenvolvimento e testes
 

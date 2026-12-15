@@ -1,5 +1,7 @@
 # Treinamento recuperável do E4
 
+A R02 integra a investigação exploratória complementar do E4, conduzida na semente 42. As três execuções de 10 épocas da R02 correspondem a três configurações nessa mesma semente. O protocolo principal E1–E5 avaliou cada configuração nas sementes 42, 123 e 2026.
+
 O treinador reutiliza o loader, as transformações e a ordem de classes do E4 original. Usa EfficientNet-B0 com pesos ImageNet, saída de 38 classes e seleção pelo maior F1 macro da validação PlantVillage. Empates preservam a primeira época. O laço usa apenas treino e validação. O loader histórico monta o objeto do teste interno para validar a divisão, mas o treinador não o itera. O PlantDoc permanece reservado para a avaliação final.
 
 ## Primeiros contrastes

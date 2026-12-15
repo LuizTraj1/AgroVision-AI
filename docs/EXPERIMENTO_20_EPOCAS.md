@@ -6,6 +6,8 @@ Investigar se o prolongamento do treinamento melhora
 o desempenho interno e a generalização externa dos
 modelos AgroVision AI.
 
+O protocolo principal E1–E5 usou 10 épocas e as sementes 42, 123 e 2026. Todas as tabelas deste documento comparam somente a semente 42. A extensão contínua R02/R03 até 50 épocas pertence a outra investigação. [Resultados principais](../README.md#8-resultados-científicos) · [Protocolo contínuo](E4_FINAL_50_EPOCAS.md)
+
 ## Metodologia
 
 - Experimentos: E1, E4 e E5.
@@ -42,20 +44,9 @@ experimentais foi o número de épocas.
 | E4 | 8 | 13 |
 | E5 | 9 | 15 |
 
-## Conclusão preliminar
+## Síntese da validação
 
-O aumento do número de épocas produziu pequenas
-melhorias no F1 macro de validação dos três modelos.
-
-A melhoria na generalização externa ainda precisa
-ser investigada.
-
-Este experimento é complementar e exploratório,
-utilizando uma única semente e um conjunto externo
-previamente analisado.
-
-Não substitui os resultados principais obtidos
-com três sementes independentes de treinamento.
+Na semente 42, os três modelos tiveram F1 de validação ligeiramente maior com 20 épocas. As seções seguintes apresentam os resultados nos testes interno e externo.
 
 ## Localização dos resultados
 
@@ -97,8 +88,7 @@ Comparação controlada utilizando a semente 42.
 
 ### Interpretação
 
-O prolongamento do treinamento produziu melhorias
-em todas as métricas externas do identificador vegetal.
+Nesta semente, os valores das cinco métricas externas do E5 foram maiores na execução de 20 épocas.
 
 A quantidade de identificações corretas aumentou
 de 126 para 130 entre as 222 imagens externas.
@@ -134,7 +124,7 @@ F1 macro nos seis cenários externos avaliados.
 ## Calibração
 
 O Expected Calibration Error foi calculado utilizando
-10 intervalos de confiança, conforme a metodologia
+10 faixas de confiança da predição, conforme a metodologia
 experimental original.
 
 | Modelo | Cenário | ECE 10 épocas (%) | ECE 20 épocas (%) |
@@ -146,8 +136,7 @@ experimental original.
 | E4 | B | 48.5450 | 53.1064 |
 | E4 | C | 44.8898 | 51.9080 |
 
-O treinamento prolongado aumentou o ECE em todos
-os cenários avaliados.
+O ECE observado foi maior nas execuções de 20 épocas nos cenários externos A, B e C.
 
 A taxa de erro entre previsões com confiança igual
 ou superior a 90% aumentou no E1 e diminuiu no E4.
@@ -175,9 +164,7 @@ vegetal e três cenários externos.
 | E4-20 + E5-10 | 36.2675 | 34.4480 | 34.0303 |
 | E4-20 + E5-20 | 42.0454 | 39.8868 | 37.1071 |
 
-A utilização do E5 de 20 épocas melhorou o F1
-macro de todas as combinações hierárquicas
-avaliadas em relação ao respectivo E5 de 10 épocas.
+Em cada par da tabela com o mesmo classificador foliar, o F1 macro observado foi maior com o E5 de 20 épocas.
 
 ## Avaliação seletiva — cenário externo A
 
@@ -206,36 +193,15 @@ originais foram reproduzidas.
 
 ## Conclusão final
 
-O aumento do número de épocas produziu pequenas
-melhorias na validação interna dos três modelos.
+Na semente 42, a execução de 20 épocas teve F1 macro de validação maior nos três modelos. No cenário A, E1 e E4 tiveram F1 externo menor e ECE maior. Nas 222 imagens do PlantDoc, o E5 passou de 126 para 130 identificações corretas. Esse contraste descreve execuções individuais em um teste externo previamente analisado.
 
-Entretanto, o prolongamento do treinamento dos
-classificadores foliares não resolveu a mudança
-de domínio, apresentando redução do desempenho
-externo e aumento do erro de calibração.
-
-O identificador vegetal apresentou comportamento
-distinto, com melhoria no desempenho externo e
-benefícios para a classificação hierárquica.
-
-Os resultados evidenciam que o efeito da duração
-do treinamento depende da tarefa e da estratégia
-de classificação utilizada.
-
-A investigação complementar foi limitada à
-semente 42 e ao conjunto externo previamente
-analisado.
-
-Não houve validação independente em campo.
-
-Os modelos originais permanecem no aplicativo,
-preservando o protocolo experimental principal.
+O cenário A contém 83 imagens e 11 classes de referência. Dois e três acertos líquidos equivalem a 2,41 e 3,61 p.p. de acurácia. A variação de F1 macro depende também da classe em que cada previsão muda. [Tabelas de comparação](../scientific_results/comparacao_10_20_epocas/)
 
 ## Encerramento experimental
 
 - 15 modelos dos experimentos principais.
 - 3 modelos dos experimentos complementares.
-- 18 modelos treinados no total.
+- 18 modelos contando apenas o protocolo principal e este complemento.
 - 24 combinações hierárquicas complementares.
 - 24 avaliações seletivas complementares.
 

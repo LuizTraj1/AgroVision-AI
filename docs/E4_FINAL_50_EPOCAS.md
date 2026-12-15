@@ -1,5 +1,7 @@
 # Contraste final do E4 até 50 épocas
 
+O contraste integra a investigação exploratória complementar R02/R03 do E4, com uma única semente (42). Os resultados do protocolo principal E1–E5 de 10 épocas reúnem as sementes 42, 123 e 2026.
+
 Os dois braços partiram do último checkpoint da época 20. Nos resultados consolidados, o melhor checkpoint desse prefixo foi o da época 18, com F1 macro de validação 0,9858364462852478 e acurácia 0,9899460673332214. A extensão importa os pesos da época 20 para continuar o treino e guarda separadamente o melhor modelo anterior.
 
 O controle mantém a política de taxa fixa. A intervenção é `--activate-plateau-on-extension`, aceito exclusivamente para um checkpoint R03 concluído na época 20, com taxa fixa e sem estado de scheduler, estendido a 50 épocas. Continuam valendo as verificações de dados, ambiente, configuração e encerramento. O limite de 50 se aplica a este protocolo final. A interface genérica anterior da R03 permanece disponível para reprodução.

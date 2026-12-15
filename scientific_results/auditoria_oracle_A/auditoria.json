@@ -1,0 +1,13 @@
+{
+  "imagens_originais": 83,
+  "imagens_unitarias": 6,
+  "percentual_unitarias": 7.228915662650603,
+  "imagens_retidas": 77,
+  "avaliacoes_originais_validadas": 36,
+  "sha256_entradas": {
+    "externo_A.csv": "d49d28f6f405a48a980cfbbaf3a953b4a329afc31943039b8887d0d3cddf7d42",
+    "predicoes_hierarquicas.csv": "b5f2729b3f720de10106afb6022aa8db18453836c6222969b87713d82084fbf5",
+    "metricas_individuais.csv": "3d676cea0702882588daeb5428696894fe705581bf7bcb2ced97294d53568c02",
+    "metricas_por_classe.csv": "5394c8ff94389bd9fe5c1f879ca5d1a774d15529707c7bba0eecd316d8da9c67"
+  }
+}

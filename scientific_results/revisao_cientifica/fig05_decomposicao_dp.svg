@@ -1,0 +1,186 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1142" height="393" viewBox="0 0 1142 393" role="img">
+  <title>Decomposição das classificações no cenário A</title>
+  <desc>Porcentagem de previsões · média ± 1 DP amostral · 10 épocas · sementes 42, 123 e 2026</desc>
+  <rect width="100%" height="100%" fill="white" />
+  <text x="16" y="34" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" text-anchor="start" fill="#22353c">Decomposição das classificações no cenário A</text>
+  <text x="16" y="62" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">Porcentagem de previsões · média ± 1 DP amostral · 10 épocas · sementes 42, 123 e 2026</text>
+  <text x="16" y="142" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">Classificação correta · PlantVillage</text>
+  <text x="16" y="181" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">Classificação correta · PlantDoc</text>
+  <text x="16" y="220" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">Planta correta, condição errada · PlantVillage</text>
+  <text x="16" y="259" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">Planta correta, condição errada · PlantDoc</text>
+  <text x="16" y="298" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">Planta errada · PlantVillage</text>
+  <text x="16" y="337" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">Planta errada · PlantDoc</text>
+  <text x="432.5" y="102" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#22353c">E1</text>
+  <line stroke-width="1" x1="360.000" y1="120.000" x2="360.000" y2="349.000" stroke="#c1cacd" />
+  <text x="360.0" y="371" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">0%</text>
+  <line stroke-width="1" x1="432.500" y1="120.000" x2="432.500" y2="349.000" stroke="#c1cacd" />
+  <text x="432.5" y="371" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">50%</text>
+  <line stroke-width="1" x1="505.000" y1="120.000" x2="505.000" y2="349.000" stroke="#c1cacd" />
+  <text x="505.0" y="371" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">100%</text>
+  <line stroke-width="2" x1="498.415" y1="137.000" x2="498.939" y2="137.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="498.415" y1="133.000" x2="498.415" y2="141.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="498.939" y1="133.000" x2="498.939" y2="141.000" stroke="#276181" />
+  <circle cx="498.677" cy="137" r="4" fill="#276181">
+    <title>E1 · Classificação correta · PlantVillage · 95.6391 ± 0.1807%</title>
+  </circle>
+  <line stroke-width="2" x1="398.902" y1="176.000" x2="404.954" y2="176.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="398.902" y1="172.000" x2="398.902" y2="180.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="404.954" y1="172.000" x2="404.954" y2="180.000" stroke="#276181" />
+  <circle cx="401.928" cy="176" r="4" fill="#276181">
+    <title>E1 · Classificação correta · PlantDoc · 28.9157 ± 2.0868%</title>
+  </circle>
+  <line stroke-width="2" x1="365.044" y1="215.000" x2="365.568" y2="215.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="365.044" y1="211.000" x2="365.044" y2="219.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="365.568" y1="211.000" x2="365.568" y2="219.000" stroke="#276181" />
+  <circle cx="365.306" cy="215" r="4" fill="#276181">
+    <title>E1 · Planta correta, condição errada · PlantVillage · 3.6591 ± 0.1807%</title>
+  </circle>
+  <line stroke-width="2" x1="400.620" y1="254.000" x2="407.894" y2="254.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="400.620" y1="250.000" x2="400.620" y2="258.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="407.894" y1="250.000" x2="407.894" y2="258.000" stroke="#276181" />
+  <circle cx="404.257" cy="254" r="4" fill="#276181">
+    <title>E1 · Planta correta, condição errada · PlantDoc · 30.5221 ± 2.5080%</title>
+  </circle>
+  <line stroke-width="2" x1="360.872" y1="293.000" x2="361.163" y2="293.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="360.872" y1="289.000" x2="360.872" y2="297.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="361.163" y1="289.000" x2="361.163" y2="297.000" stroke="#276181" />
+  <circle cx="361.018" cy="293" r="4" fill="#276181">
+    <title>E1 · Planta errada · PlantVillage · 0.7018 ± 0.1003%</title>
+  </circle>
+  <line stroke-width="2" x1="417.807" y1="332.000" x2="419.824" y2="332.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="417.807" y1="328.000" x2="417.807" y2="336.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="419.824" y1="328.000" x2="419.824" y2="336.000" stroke="#276181" />
+  <circle cx="418.815" cy="332" r="4" fill="#276181">
+    <title>E1 · Planta errada · PlantDoc · 40.5622 ± 0.6956%</title>
+  </circle>
+  <text x="625.5" y="102" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#22353c">E2</text>
+  <line stroke-width="1" x1="553.000" y1="120.000" x2="553.000" y2="349.000" stroke="#c1cacd" />
+  <text x="553.0" y="371" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">0%</text>
+  <line stroke-width="1" x1="625.500" y1="120.000" x2="625.500" y2="349.000" stroke="#c1cacd" />
+  <text x="625.5" y="371" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">50%</text>
+  <line stroke-width="1" x1="698.000" y1="120.000" x2="698.000" y2="349.000" stroke="#c1cacd" />
+  <text x="698.0" y="371" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">100%</text>
+  <line stroke-width="2" x1="688.077" y1="137.000" x2="689.753" y2="137.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="688.077" y1="133.000" x2="688.077" y2="141.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="689.753" y1="133.000" x2="689.753" y2="141.000" stroke="#a74e18" />
+  <circle cx="688.915" cy="137" r="4" fill="#a74e18">
+    <title>E2 · Classificação correta · PlantVillage · 93.7343 ± 0.5781%</title>
+  </circle>
+  <line stroke-width="2" x1="588.559" y1="176.000" x2="597.803" y2="176.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="588.559" y1="172.000" x2="588.559" y2="180.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="597.803" y1="172.000" x2="597.803" y2="180.000" stroke="#a74e18" />
+  <circle cx="593.181" cy="176" r="4" fill="#a74e18">
+    <title>E2 · Classificação correta · PlantDoc · 27.7108 ± 3.1877%</title>
+  </circle>
+  <line stroke-width="2" x1="558.977" y1="215.000" x2="560.929" y2="215.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="558.977" y1="211.000" x2="558.977" y2="219.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="560.929" y1="211.000" x2="560.929" y2="219.000" stroke="#a74e18" />
+  <circle cx="559.953" cy="215" r="4" fill="#a74e18">
+    <title>E2 · Planta correta, condição errada · PlantVillage · 4.7953 ± 0.6731%</title>
+  </circle>
+  <line stroke-width="2" x1="592.214" y1="254.000" x2="602.300" y2="254.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="592.214" y1="250.000" x2="592.214" y2="258.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="602.300" y1="250.000" x2="602.300" y2="258.000" stroke="#a74e18" />
+  <circle cx="597.257" cy="254" r="4" fill="#a74e18">
+    <title>E2 · Planta correta, condição errada · PlantDoc · 30.5221 ± 3.4780%</title>
+  </circle>
+  <line stroke-width="2" x1="554.981" y1="293.000" x2="555.283" y2="293.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="554.981" y1="289.000" x2="554.981" y2="297.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="555.283" y1="289.000" x2="555.283" y2="297.000" stroke="#a74e18" />
+  <circle cx="555.132" cy="293" r="4" fill="#a74e18">
+    <title>E2 · Planta errada · PlantVillage · 1.4703 ± 0.1043%</title>
+  </circle>
+  <line stroke-width="2" x1="607.946" y1="332.000" x2="619.178" y2="332.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="607.946" y1="328.000" x2="607.946" y2="336.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="619.178" y1="328.000" x2="619.178" y2="336.000" stroke="#a74e18" />
+  <circle cx="613.562" cy="332" r="4" fill="#a74e18">
+    <title>E2 · Planta errada · PlantDoc · 41.7671 ± 3.8730%</title>
+  </circle>
+  <text x="818.5" y="102" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#22353c">E3</text>
+  <line stroke-width="1" x1="746.000" y1="120.000" x2="746.000" y2="349.000" stroke="#c1cacd" />
+  <text x="746.0" y="371" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">0%</text>
+  <line stroke-width="1" x1="818.500" y1="120.000" x2="818.500" y2="349.000" stroke="#c1cacd" />
+  <text x="818.5" y="371" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">50%</text>
+  <line stroke-width="1" x1="891.000" y1="120.000" x2="891.000" y2="349.000" stroke="#c1cacd" />
+  <text x="891.0" y="371" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">100%</text>
+  <line stroke-width="2" x1="887.675" y1="137.000" x2="887.978" y2="137.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="887.675" y1="133.000" x2="887.675" y2="141.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="887.978" y1="133.000" x2="887.978" y2="141.000" stroke="#277152" />
+  <circle cx="887.826" cy="137" r="4" fill="#277152">
+    <title>E3 · Classificação correta · PlantVillage · 97.8112 ± 0.1043%</title>
+  </circle>
+  <line stroke-width="2" x1="779.703" y1="176.000" x2="793.823" y2="176.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="779.703" y1="172.000" x2="779.703" y2="180.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="793.823" y1="172.000" x2="793.823" y2="180.000" stroke="#277152" />
+  <circle cx="786.763" cy="176" r="4" fill="#277152">
+    <title>E3 · Classificação correta · PlantDoc · 28.1124 ± 4.8692%</title>
+  </circle>
+  <line stroke-width="2" x1="748.617" y1="215.000" x2="748.762" y2="215.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="748.617" y1="211.000" x2="748.617" y2="219.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="748.762" y1="211.000" x2="748.762" y2="219.000" stroke="#277152" />
+  <circle cx="748.689" cy="215" r="4" fill="#277152">
+    <title>E3 · Planta correta, condição errada · PlantVillage · 1.8546 ± 0.0501%</title>
+  </circle>
+  <line stroke-width="2" x1="773.311" y1="254.000" x2="790.897" y2="254.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="773.311" y1="250.000" x2="773.311" y2="258.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="790.897" y1="250.000" x2="790.897" y2="258.000" stroke="#277152" />
+  <circle cx="782.104" cy="254" r="4" fill="#277152">
+    <title>E3 · Planta correta, condição errada · PlantDoc · 24.8996 ± 6.0641%</title>
+  </circle>
+  <line stroke-width="2" x1="746.275" y1="293.000" x2="746.694" y2="293.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="746.275" y1="289.000" x2="746.275" y2="297.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="746.694" y1="289.000" x2="746.694" y2="297.000" stroke="#277152" />
+  <circle cx="746.485" cy="293" r="4" fill="#277152">
+    <title>E3 · Planta errada · PlantVillage · 0.3342 ± 0.1447%</title>
+  </circle>
+  <line stroke-width="2" x1="798.410" y1="332.000" x2="829.855" y2="332.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="798.410" y1="328.000" x2="798.410" y2="336.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="829.855" y1="328.000" x2="829.855" y2="336.000" stroke="#277152" />
+  <circle cx="814.133" cy="332" r="4" fill="#277152">
+    <title>E3 · Planta errada · PlantDoc · 46.9880 ± 10.8434%</title>
+  </circle>
+  <text x="1011.5" y="102" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#22353c">E4</text>
+  <line stroke-width="1" x1="939.000" y1="120.000" x2="939.000" y2="349.000" stroke="#c1cacd" />
+  <text x="939.0" y="371" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">0%</text>
+  <line stroke-width="1" x1="1011.500" y1="120.000" x2="1011.500" y2="349.000" stroke="#c1cacd" />
+  <text x="1011.5" y="371" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">50%</text>
+  <line stroke-width="1" x1="1084.000" y1="120.000" x2="1084.000" y2="349.000" stroke="#c1cacd" />
+  <text x="1084.0" y="371" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">100%</text>
+  <line stroke-width="2" x1="1079.640" y1="137.000" x2="1080.608" y2="137.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="1079.640" y1="133.000" x2="1079.640" y2="141.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="1080.608" y1="133.000" x2="1080.608" y2="141.000" stroke="#86406b" />
+  <circle cx="1080.124" cy="137" r="4" fill="#86406b">
+    <title>E4 · Classificação correta · PlantVillage · 97.3266 ± 0.3338%</title>
+  </circle>
+  <line stroke-width="2" x1="976.755" y1="176.000" x2="987.430" y2="176.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="976.755" y1="172.000" x2="976.755" y2="180.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="987.430" y1="172.000" x2="987.430" y2="180.000" stroke="#86406b" />
+  <circle cx="982.092" cy="176" r="4" fill="#86406b">
+    <title>E4 · Classificação correta · PlantDoc · 29.7189 ± 3.6808%</title>
+  </circle>
+  <line stroke-width="2" x1="941.082" y1="215.000" x2="942.684" y2="215.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="941.082" y1="211.000" x2="941.082" y2="219.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="942.684" y1="211.000" x2="942.684" y2="219.000" stroke="#86406b" />
+  <circle cx="941.883" cy="215" r="4" fill="#86406b">
+    <title>E4 · Planta correta, condição errada · PlantVillage · 1.9883 ± 0.5521%</title>
+  </circle>
+  <line stroke-width="2" x1="968.942" y1="254.000" x2="974.279" y2="254.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="968.942" y1="250.000" x2="968.942" y2="258.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="974.279" y1="250.000" x2="974.279" y2="258.000" stroke="#86406b" />
+  <circle cx="971.610" cy="254" r="4" fill="#86406b">
+    <title>E4 · Planta correta, condição errada · PlantDoc · 22.4900 ± 1.8404%</title>
+  </circle>
+  <line stroke-width="2" x1="939.650" y1="293.000" x2="940.337" y2="293.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="939.650" y1="289.000" x2="939.650" y2="297.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="940.337" y1="289.000" x2="940.337" y2="297.000" stroke="#86406b" />
+  <circle cx="939.993" cy="293" r="4" fill="#86406b">
+    <title>E4 · Planta errada · PlantVillage · 0.6850 ± 0.2369%</title>
+  </circle>
+  <line stroke-width="2" x1="1001.237" y1="332.000" x2="1015.358" y2="332.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="1001.237" y1="328.000" x2="1001.237" y2="336.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="1015.358" y1="328.000" x2="1015.358" y2="336.000" stroke="#86406b" />
+  <circle cx="1008.297" cy="332" r="4" fill="#86406b">
+    <title>E4 · Planta errada · PlantDoc · 47.7912 ± 4.8692%</title>
+  </circle>
+</svg>

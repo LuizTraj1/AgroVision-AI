@@ -1,5 +1,7 @@
 # Segunda fase experimental do E4
 
+A R03 integra a investigação exploratória complementar do E4 na semente 42. A continuação do controle R02 até a época 20 pertence a uma trajetória distinta do complemento histórico E4 de 20 épocas iniciado desde ImageNet.
+
 O controle R02 concluiu 10 épocas com F1 macro de validação de 98,3514% e acurácia de 98,7003%. Aquecimento e progressivo também foram executados com a semente 42. A segunda fase preservou o controle como referência operacional e o estendeu continuamente até 20 épocas. Os dois braços finais partiram desse checkpoint e chegaram a 50 épocas. Entre os perfis abaixo, apenas ReduceLROnPlateau foi aplicado ao contraste final, a partir da época 21. Consulte o [protocolo executado](E4_FINAL_50_EPOCAS.md).
 
 ## Hipóteses

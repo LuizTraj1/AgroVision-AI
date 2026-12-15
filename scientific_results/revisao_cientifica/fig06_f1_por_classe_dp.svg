@@ -1,0 +1,311 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1142" height="588" viewBox="0 0 1142 588" role="img">
+  <title>F1 por condição foliar no PlantDoc A</title>
+  <desc>F1 por classe (%) · média ± 1 DP amostral · 83 imagens · 10 épocas · sementes 42, 123 e 2026</desc>
+  <rect width="100%" height="100%" fill="white" />
+  <text x="16" y="34" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold" text-anchor="start" fill="#22353c">F1 por condição foliar no PlantDoc A</text>
+  <text x="16" y="62" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">F1 por classe (%) · média ± 1 DP amostral · 83 imagens · 10 épocas · sementes 42, 123 e 2026</text>
+  <text x="16" y="142" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">Sarna da macieira (n=10)</text>
+  <text x="16" y="181" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">Cercosporiose do milho (n=3)</text>
+  <text x="16" y="220" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">Podridão negra da videira (n=8)</text>
+  <text x="16" y="259" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">Mancha-de-alternária da batata (n=6)</text>
+  <text x="16" y="298" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">Requeima da batata (n=5)</text>
+  <text x="16" y="337" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">Oídio da abóbora (n=6)</text>
+  <text x="16" y="376" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">Mancha bacteriana do tomateiro (n=7)</text>
+  <text x="16" y="415" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">Mancha-de-alternária do tomateiro (n=9)</text>
+  <text x="16" y="454" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">Requeima do tomateiro (n=9)</text>
+  <text x="16" y="493" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">Septoriose do tomateiro (n=10)</text>
+  <text x="16" y="532" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#22353c">Mosaico do tomateiro (n=10)</text>
+  <text x="439.75" y="102" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#22353c">E1</text>
+  <line stroke-width="1" x1="374.500" y1="120.000" x2="374.500" y2="544.000" stroke="#c1cacd" />
+  <text x="374.5" y="566" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">0%</text>
+  <line stroke-width="1" x1="447.000" y1="120.000" x2="447.000" y2="544.000" stroke="#c1cacd" />
+  <text x="447.0" y="566" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">50%</text>
+  <line stroke-width="1" x1="519.500" y1="120.000" x2="519.500" y2="544.000" stroke="#c1cacd" />
+  <text x="519.5" y="566" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">100%</text>
+  <line stroke-width="2" x1="418.297" y1="137.000" x2="439.763" y2="137.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="418.297" y1="133.000" x2="418.297" y2="141.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="439.763" y1="133.000" x2="439.763" y2="141.000" stroke="#276181" />
+  <circle cx="429.030" cy="137" r="4" fill="#276181">
+    <title>E1 · Sarna da macieira (n=10) · 37.6068 ± 7.4019%</title>
+  </circle>
+  <line stroke-width="2" x1="447.000" y1="176.000" x2="447.000" y2="176.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="447.000" y1="172.000" x2="447.000" y2="180.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="447.000" y1="172.000" x2="447.000" y2="180.000" stroke="#276181" />
+  <circle cx="447.000" cy="176" r="4" fill="#276181">
+    <title>E1 · Cercosporiose do milho (n=3) · 50.0000 ± 0.0000%</title>
+  </circle>
+  <line stroke-width="2" x1="454.023" y1="215.000" x2="486.508" y2="215.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="454.023" y1="211.000" x2="454.023" y2="219.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="486.508" y1="211.000" x2="486.508" y2="219.000" stroke="#276181" />
+  <circle cx="470.265" cy="215" r="4" fill="#276181">
+    <title>E1 · Podridão negra da videira (n=8) · 66.0451 ± 11.2018%</title>
+  </circle>
+  <line stroke-width="2" x1="405.115" y1="254.000" x2="416.022" y2="254.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="405.115" y1="250.000" x2="405.115" y2="258.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="416.022" y1="250.000" x2="416.022" y2="258.000" stroke="#276181" />
+  <circle cx="410.568" cy="254" r="4" fill="#276181">
+    <title>E1 · Mancha-de-alternária da batata (n=6) · 24.8747 ± 3.7610%</title>
+  </circle>
+  <line stroke-width="2" x1="407.082" y1="293.000" x2="411.733" y2="293.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="407.082" y1="289.000" x2="407.082" y2="297.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="411.733" y1="289.000" x2="411.733" y2="297.000" stroke="#276181" />
+  <circle cx="409.407" cy="293" r="4" fill="#276181">
+    <title>E1 · Requeima da batata (n=5) · 24.0741 ± 1.6038%</title>
+  </circle>
+  <line stroke-width="2" x1="436.979" y1="332.000" x2="446.281" y2="332.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="436.979" y1="328.000" x2="436.979" y2="336.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="446.281" y1="328.000" x2="446.281" y2="336.000" stroke="#276181" />
+  <circle cx="441.630" cy="332" r="4" fill="#276181">
+    <title>E1 · Oídio da abóbora (n=6) · 46.2963 ± 3.2075%</title>
+  </circle>
+  <line stroke-width="2" x1="374.500" y1="371.000" x2="374.500" y2="371.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="374.500" y1="367.000" x2="374.500" y2="375.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="374.500" y1="367.000" x2="374.500" y2="375.000" stroke="#276181" />
+  <circle cx="374.500" cy="371" r="4" fill="#276181">
+    <title>E1 · Mancha bacteriana do tomateiro (n=7) · 0.0000 ± 0.0000%</title>
+  </circle>
+  <line stroke-width="2" x1="423.317" y1="410.000" x2="439.535" y2="410.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="423.317" y1="406.000" x2="423.317" y2="414.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="439.535" y1="406.000" x2="439.535" y2="414.000" stroke="#276181" />
+  <circle cx="431.426" cy="410" r="4" fill="#276181">
+    <title>E1 · Mancha-de-alternária do tomateiro (n=9) · 39.2593 ± 5.5925%</title>
+  </circle>
+  <line stroke-width="2" x1="428.876" y1="449.000" x2="450.977" y2="449.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="428.876" y1="445.000" x2="428.876" y2="453.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="450.977" y1="445.000" x2="450.977" y2="453.000" stroke="#276181" />
+  <circle cx="439.926" cy="449" r="4" fill="#276181">
+    <title>E1 · Requeima do tomateiro (n=9) · 45.1216 ± 7.6211%</title>
+  </circle>
+  <line stroke-width="2" x1="415.839" y1="488.000" x2="439.742" y2="488.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="415.839" y1="484.000" x2="415.839" y2="492.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="439.742" y1="484.000" x2="439.742" y2="492.000" stroke="#276181" />
+  <circle cx="427.791" cy="488" r="4" fill="#276181">
+    <title>E1 · Septoriose do tomateiro (n=10) · 36.7521 ± 8.2424%</title>
+  </circle>
+  <line stroke-width="2" x1="374.500" y1="527.000" x2="374.500" y2="527.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="374.500" y1="523.000" x2="374.500" y2="531.000" stroke="#276181" />
+  <line stroke-width="1.6" x1="374.500" y1="523.000" x2="374.500" y2="531.000" stroke="#276181" />
+  <circle cx="374.500" cy="527" r="4" fill="#276181">
+    <title>E1 · Mosaico do tomateiro (n=10) · 0.0000 ± 0.0000%</title>
+  </circle>
+  <text x="632.75" y="102" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#22353c">E2</text>
+  <line stroke-width="1" x1="567.500" y1="120.000" x2="567.500" y2="544.000" stroke="#c1cacd" />
+  <text x="567.5" y="566" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">0%</text>
+  <line stroke-width="1" x1="640.000" y1="120.000" x2="640.000" y2="544.000" stroke="#c1cacd" />
+  <text x="640.0" y="566" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">50%</text>
+  <line stroke-width="1" x1="712.500" y1="120.000" x2="712.500" y2="544.000" stroke="#c1cacd" />
+  <text x="712.5" y="566" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">100%</text>
+  <line stroke-width="2" x1="634.423" y1="137.000" x2="634.423" y2="137.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="634.423" y1="133.000" x2="634.423" y2="141.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="634.423" y1="133.000" x2="634.423" y2="141.000" stroke="#a74e18" />
+  <circle cx="634.423" cy="137" r="4" fill="#a74e18">
+    <title>E2 · Sarna da macieira (n=10) · 46.1538 ± 0.0000%</title>
+  </circle>
+  <line stroke-width="2" x1="640.000" y1="176.000" x2="640.000" y2="176.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="640.000" y1="172.000" x2="640.000" y2="180.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="640.000" y1="172.000" x2="640.000" y2="180.000" stroke="#a74e18" />
+  <circle cx="640.000" cy="176" r="4" fill="#a74e18">
+    <title>E2 · Cercosporiose do milho (n=3) · 50.0000 ± 0.0000%</title>
+  </circle>
+  <line stroke-width="2" x1="622.941" y1="215.000" x2="661.936" y2="215.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="622.941" y1="211.000" x2="622.941" y2="219.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="661.936" y1="211.000" x2="661.936" y2="219.000" stroke="#a74e18" />
+  <circle cx="642.438" cy="215" r="4" fill="#a74e18">
+    <title>E2 · Podridão negra da videira (n=8) · 51.6817 ± 13.4466%</title>
+  </circle>
+  <line stroke-width="2" x1="568.415" y1="254.000" x2="607.234" y2="254.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="568.415" y1="250.000" x2="568.415" y2="258.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="607.234" y1="250.000" x2="607.234" y2="258.000" stroke="#a74e18" />
+  <circle cx="587.825" cy="254" r="4" fill="#a74e18">
+    <title>E2 · Mancha-de-alternária da batata (n=6) · 14.0171 ± 13.3858%</title>
+  </circle>
+  <line stroke-width="2" x1="569.865" y1="293.000" x2="604.193" y2="293.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="569.865" y1="289.000" x2="569.865" y2="297.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="604.193" y1="289.000" x2="604.193" y2="297.000" stroke="#a74e18" />
+  <circle cx="587.029" cy="293" r="4" fill="#a74e18">
+    <title>E2 · Requeima da batata (n=5) · 13.4680 ± 11.8373%</title>
+  </circle>
+  <line stroke-width="2" x1="649.997" y1="332.000" x2="671.306" y2="332.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="649.997" y1="328.000" x2="649.997" y2="336.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="671.306" y1="328.000" x2="671.306" y2="336.000" stroke="#a74e18" />
+  <circle cx="660.652" cy="332" r="4" fill="#a74e18">
+    <title>E2 · Oídio da abóbora (n=6) · 64.2424 ± 7.3481%</title>
+  </circle>
+  <line stroke-width="2" x1="567.500" y1="371.000" x2="567.500" y2="371.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="567.500" y1="367.000" x2="567.500" y2="375.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="567.500" y1="367.000" x2="567.500" y2="375.000" stroke="#a74e18" />
+  <circle cx="567.500" cy="371" r="4" fill="#a74e18">
+    <title>E2 · Mancha bacteriana do tomateiro (n=7) · 0.0000 ± 0.0000%</title>
+  </circle>
+  <line stroke-width="2" x1="608.526" y1="410.000" x2="640.705" y2="410.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="608.526" y1="406.000" x2="608.526" y2="414.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="640.705" y1="406.000" x2="640.705" y2="414.000" stroke="#a74e18" />
+  <circle cx="624.615" cy="410" r="4" fill="#a74e18">
+    <title>E2 · Mancha-de-alternária do tomateiro (n=9) · 39.3900 ± 11.0960%</title>
+  </circle>
+  <line stroke-width="2" x1="631.251" y1="449.000" x2="635.767" y2="449.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="631.251" y1="445.000" x2="631.251" y2="453.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="635.767" y1="445.000" x2="635.767" y2="453.000" stroke="#a74e18" />
+  <circle cx="633.509" cy="449" r="4" fill="#a74e18">
+    <title>E2 · Requeima do tomateiro (n=9) · 45.5235 ± 1.5572%</title>
+  </circle>
+  <line stroke-width="2" x1="569.715" y1="488.000" x2="598.972" y2="488.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="569.715" y1="484.000" x2="569.715" y2="492.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="598.972" y1="484.000" x2="598.972" y2="492.000" stroke="#a74e18" />
+  <circle cx="584.343" cy="488" r="4" fill="#a74e18">
+    <title>E2 · Septoriose do tomateiro (n=10) · 11.6162 ± 10.0884%</title>
+  </circle>
+  <line stroke-width="2" x1="567.500" y1="527.000" x2="567.500" y2="527.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="567.500" y1="523.000" x2="567.500" y2="531.000" stroke="#a74e18" />
+  <line stroke-width="1.6" x1="567.500" y1="523.000" x2="567.500" y2="531.000" stroke="#a74e18" />
+  <circle cx="567.500" cy="527" r="4" fill="#a74e18">
+    <title>E2 · Mosaico do tomateiro (n=10) · 0.0000 ± 0.0000%</title>
+  </circle>
+  <text x="825.75" y="102" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#22353c">E3</text>
+  <line stroke-width="1" x1="760.500" y1="120.000" x2="760.500" y2="544.000" stroke="#c1cacd" />
+  <text x="760.5" y="566" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">0%</text>
+  <line stroke-width="1" x1="833.000" y1="120.000" x2="833.000" y2="544.000" stroke="#c1cacd" />
+  <text x="833.0" y="566" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">50%</text>
+  <line stroke-width="1" x1="905.500" y1="120.000" x2="905.500" y2="544.000" stroke="#c1cacd" />
+  <text x="905.5" y="566" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">100%</text>
+  <line stroke-width="2" x1="786.864" y1="137.000" x2="786.864" y2="137.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="786.864" y1="133.000" x2="786.864" y2="141.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="786.864" y1="133.000" x2="786.864" y2="141.000" stroke="#277152" />
+  <circle cx="786.864" cy="137" r="4" fill="#277152">
+    <title>E3 · Sarna da macieira (n=10) · 18.1818 ± 0.0000%</title>
+  </circle>
+  <line stroke-width="2" x1="833.000" y1="176.000" x2="833.000" y2="176.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="833.000" y1="172.000" x2="833.000" y2="180.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="833.000" y1="172.000" x2="833.000" y2="180.000" stroke="#277152" />
+  <circle cx="833.000" cy="176" r="4" fill="#277152">
+    <title>E3 · Cercosporiose do milho (n=3) · 50.0000 ± 0.0000%</title>
+  </circle>
+  <line stroke-width="2" x1="747.634" y1="215.000" x2="808.518" y2="215.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="747.634" y1="211.000" x2="747.634" y2="219.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="808.518" y1="211.000" x2="808.518" y2="219.000" stroke="#277152" />
+  <circle cx="778.076" cy="215" r="4" fill="#277152">
+    <title>E3 · Podridão negra da videira (n=8) · 12.1212 ± 20.9946%</title>
+  </circle>
+  <line stroke-width="2" x1="765.680" y1="254.000" x2="832.653" y2="254.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="765.680" y1="250.000" x2="765.680" y2="258.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="832.653" y1="250.000" x2="832.653" y2="258.000" stroke="#277152" />
+  <circle cx="799.167" cy="254" r="4" fill="#277152">
+    <title>E3 · Mancha-de-alternária da batata (n=6) · 26.6667 ± 23.0940%</title>
+  </circle>
+  <line stroke-width="2" x1="763.541" y1="293.000" x2="813.848" y2="293.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="763.541" y1="289.000" x2="763.541" y2="297.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="813.848" y1="289.000" x2="813.848" y2="297.000" stroke="#277152" />
+  <circle cx="788.694" cy="293" r="4" fill="#277152">
+    <title>E3 · Requeima da batata (n=5) · 19.4444 ± 17.3472%</title>
+  </circle>
+  <line stroke-width="2" x1="827.076" y1="332.000" x2="860.819" y2="332.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="827.076" y1="328.000" x2="827.076" y2="336.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="860.819" y1="328.000" x2="860.819" y2="336.000" stroke="#277152" />
+  <circle cx="843.947" cy="332" r="4" fill="#277152">
+    <title>E3 · Oídio da abóbora (n=6) · 57.5499 ± 11.6357%</title>
+  </circle>
+  <line stroke-width="2" x1="760.500" y1="371.000" x2="760.500" y2="371.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="760.500" y1="367.000" x2="760.500" y2="375.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="760.500" y1="367.000" x2="760.500" y2="375.000" stroke="#277152" />
+  <circle cx="760.500" cy="371" r="4" fill="#277152">
+    <title>E3 · Mancha bacteriana do tomateiro (n=7) · 0.0000 ± 0.0000%</title>
+  </circle>
+  <line stroke-width="2" x1="826.582" y1="410.000" x2="840.615" y2="410.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="826.582" y1="406.000" x2="826.582" y2="414.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="840.615" y1="406.000" x2="840.615" y2="414.000" stroke="#277152" />
+  <circle cx="833.598" cy="410" r="4" fill="#277152">
+    <title>E3 · Mancha-de-alternária do tomateiro (n=9) · 50.4127 ± 4.8387%</title>
+  </circle>
+  <line stroke-width="2" x1="837.054" y1="449.000" x2="844.618" y2="449.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="837.054" y1="445.000" x2="837.054" y2="453.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="844.618" y1="445.000" x2="844.618" y2="453.000" stroke="#277152" />
+  <circle cx="840.836" cy="449" r="4" fill="#277152">
+    <title>E3 · Requeima do tomateiro (n=9) · 55.4040 ± 2.6082%</title>
+  </circle>
+  <line stroke-width="2" x1="776.437" y1="488.000" x2="837.854" y2="488.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="776.437" y1="484.000" x2="776.437" y2="492.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="837.854" y1="484.000" x2="837.854" y2="492.000" stroke="#277152" />
+  <circle cx="807.146" cy="488" r="4" fill="#277152">
+    <title>E3 · Septoriose do tomateiro (n=10) · 32.1693 ± 21.1780%</title>
+  </circle>
+  <line stroke-width="2" x1="760.500" y1="527.000" x2="760.500" y2="527.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="760.500" y1="523.000" x2="760.500" y2="531.000" stroke="#277152" />
+  <line stroke-width="1.6" x1="760.500" y1="523.000" x2="760.500" y2="531.000" stroke="#277152" />
+  <circle cx="760.500" cy="527" r="4" fill="#277152">
+    <title>E3 · Mosaico do tomateiro (n=10) · 0.0000 ± 0.0000%</title>
+  </circle>
+  <text x="1018.75" y="102" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#22353c">E4</text>
+  <line stroke-width="1" x1="953.500" y1="120.000" x2="953.500" y2="544.000" stroke="#c1cacd" />
+  <text x="953.5" y="566" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">0%</text>
+  <line stroke-width="1" x1="1026.000" y1="120.000" x2="1026.000" y2="544.000" stroke="#c1cacd" />
+  <text x="1026.0" y="566" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">50%</text>
+  <line stroke-width="1" x1="1098.500" y1="120.000" x2="1098.500" y2="544.000" stroke="#c1cacd" />
+  <text x="1098.5" y="566" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#22353c">100%</text>
+  <line stroke-width="2" x1="974.503" y1="137.000" x2="999.871" y2="137.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="974.503" y1="133.000" x2="974.503" y2="141.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="999.871" y1="133.000" x2="999.871" y2="141.000" stroke="#86406b" />
+  <circle cx="987.187" cy="137" r="4" fill="#86406b">
+    <title>E4 · Sarna da macieira (n=10) · 23.2323 ± 8.7477%</title>
+  </circle>
+  <line stroke-width="2" x1="1029.885" y1="176.000" x2="1080.115" y2="176.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="1029.885" y1="172.000" x2="1029.885" y2="180.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="1080.115" y1="172.000" x2="1080.115" y2="180.000" stroke="#86406b" />
+  <circle cx="1055.000" cy="176" r="4" fill="#86406b">
+    <title>E4 · Cercosporiose do milho (n=3) · 70.0000 ± 17.3205%</title>
+  </circle>
+  <line stroke-width="2" x1="972.821" y1="215.000" x2="1033.147" y2="215.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="972.821" y1="211.000" x2="972.821" y2="219.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="1033.147" y1="211.000" x2="1033.147" y2="219.000" stroke="#86406b" />
+  <circle cx="1002.984" cy="215" r="4" fill="#86406b">
+    <title>E4 · Podridão negra da videira (n=8) · 34.1270 ± 20.8021%</title>
+  </circle>
+  <line stroke-width="2" x1="945.637" y1="254.000" x2="982.844" y2="254.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="945.637" y1="250.000" x2="945.637" y2="258.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="982.844" y1="250.000" x2="982.844" y2="258.000" stroke="#86406b" />
+  <circle cx="964.241" cy="254" r="4" fill="#86406b">
+    <title>E4 · Mancha-de-alternária da batata (n=6) · 7.4074 ± 12.8300%</title>
+  </circle>
+  <line stroke-width="2" x1="956.456" y1="293.000" x2="996.193" y2="293.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="956.456" y1="289.000" x2="956.456" y2="297.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="996.193" y1="289.000" x2="996.193" y2="297.000" stroke="#86406b" />
+  <circle cx="976.324" cy="293" r="4" fill="#86406b">
+    <title>E4 · Requeima da batata (n=5) · 15.7407 ± 13.7025%</title>
+  </circle>
+  <line stroke-width="2" x1="1015.852" y1="332.000" x2="1074.477" y2="332.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="1015.852" y1="328.000" x2="1015.852" y2="336.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="1074.477" y1="328.000" x2="1074.477" y2="336.000" stroke="#86406b" />
+  <circle cx="1045.164" cy="332" r="4" fill="#86406b">
+    <title>E4 · Oídio da abóbora (n=6) · 63.2168 ± 20.2155%</title>
+  </circle>
+  <line stroke-width="2" x1="953.500" y1="371.000" x2="953.500" y2="371.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="953.500" y1="367.000" x2="953.500" y2="375.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="953.500" y1="367.000" x2="953.500" y2="375.000" stroke="#86406b" />
+  <circle cx="953.500" cy="371" r="4" fill="#86406b">
+    <title>E4 · Mancha bacteriana do tomateiro (n=7) · 0.0000 ± 0.0000%</title>
+  </circle>
+  <line stroke-width="2" x1="1009.775" y1="410.000" x2="1034.344" y2="410.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="1009.775" y1="406.000" x2="1009.775" y2="414.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="1034.344" y1="406.000" x2="1034.344" y2="414.000" stroke="#86406b" />
+  <circle cx="1022.060" cy="410" r="4" fill="#86406b">
+    <title>E4 · Mancha-de-alternária do tomateiro (n=9) · 47.2826 ± 8.4720%</title>
+  </circle>
+  <line stroke-width="2" x1="1032.816" y1="449.000" x2="1049.431" y2="449.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="1032.816" y1="445.000" x2="1032.816" y2="453.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="1049.431" y1="445.000" x2="1049.431" y2="453.000" stroke="#86406b" />
+  <circle cx="1041.123" cy="449" r="4" fill="#86406b">
+    <title>E4 · Requeima do tomateiro (n=9) · 60.4299 ± 5.7295%</title>
+  </circle>
+  <line stroke-width="2" x1="976.209" y1="488.000" x2="1018.370" y2="488.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="976.209" y1="484.000" x2="976.209" y2="492.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="1018.370" y1="484.000" x2="1018.370" y2="492.000" stroke="#86406b" />
+  <circle cx="997.289" cy="488" r="4" fill="#86406b">
+    <title>E4 · Septoriose do tomateiro (n=10) · 30.1994 ± 14.5383%</title>
+  </circle>
+  <line stroke-width="2" x1="953.500" y1="527.000" x2="953.500" y2="527.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="953.500" y1="523.000" x2="953.500" y2="531.000" stroke="#86406b" />
+  <line stroke-width="1.6" x1="953.500" y1="523.000" x2="953.500" y2="531.000" stroke="#86406b" />
+  <circle cx="953.500" cy="527" r="4" fill="#86406b">
+    <title>E4 · Mosaico do tomateiro (n=10) · 0.0000 ± 0.0000%</title>
+  </circle>
+</svg>

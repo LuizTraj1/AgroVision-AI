@@ -67,7 +67,7 @@ Foram executados cinco experimentos:
 | E4 | src/treinar_augmentation_finetuning_38_classes.py |
 | E5 | src/treinar_identificacao_vegetal.py |
 
-Cada experimento utiliza três sementes:
+O protocolo principal tem 10 épocas e três sementes por configuração:
 
 - 42
 - 123
@@ -96,6 +96,22 @@ e probabilidades previamente geradas.
 
 Esses comandos exigem os arquivos intermediários
 produzidos pelas etapas anteriores.
+
+### Auditoria do Oracle no cenário A
+
+A [auditoria de 10 épocas](AUDITORIA_ORACLE_A.md) reproduziu as 36 avaliações originais e recalculou os três modos nas 77 imagens retidas. O cálculo por imagem exige o manifesto e as previsões originais, mantidos fora da publicação. Para conferir os sete arquivos, executar os testes sintéticos e reproduzir as figuras 05, 06 e 08, bastam os arquivos públicos e a biblioteca padrão do Python 3.11 ou posterior.
+
+```bash
+(
+  set -e
+  (cd scientific_results/auditoria_oracle_A && sha256sum -c SHA256SUMS)
+  python3 -m unittest discover -s tests -p 'test_auditar_oracle_cenario_a.py' -v
+  mkdir -p results
+  pasta=$(mktemp -d results/revisao.XXXXXXXX)
+  python3 src/gerar_figuras_revisao.py --saida "$pasta/figuras"
+  (cd "$pasta/figuras" && sha256sum -c ../../../scientific_results/revisao_cientifica/SHA256SUMS)
+)
+```
 
 ### Reprodução da etapa final do E4
 

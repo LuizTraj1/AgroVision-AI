@@ -1,6 +1,6 @@
 # Avaliação científica final do E4
 
-O treinamento está encerrado. O Controle 50 permanece a escolha provisória pelo F1 macro de validação informado pelo autor, 0,9885404706001282 na época 50. O Plateau 50 obteve 0,9875499606132507 na época 45. A avaliação com a semente 42 é descritiva. O PlantDoc é uma comparação externa exploratória e seus resultados não serão usados para trocar o modelo selecionado, ajustar parâmetros ou tomar decisões de implantação.
+Esta avaliação pertence à investigação exploratória R02/R03 até 50 épocas. O treinamento está encerrado. O Controle 50 permanece a escolha provisória pelo F1 macro de validação informado pelo autor, 0,9885404706001282 na época 50. O Plateau 50 obteve 0,9875499606132507 na época 45. A avaliação com a semente 42 é descritiva. O PlantDoc é uma comparação externa exploratória e seus resultados não serão usados para trocar o modelo selecionado, ajustar parâmetros ou tomar decisões de implantação.
 
 Os dois checkpoints usam a mesma raiz:
 
@@ -46,5 +46,9 @@ python -m src.avaliacao_final_e4 consolidar
 ```
 
 A inferência exige o ambiente histórico com CUDA. A consolidação usa somente a biblioteca padrão do Python 3.11. A avaliação real foi concluída no ambiente histórico. Os dados agregados estão em [scientific_results/e4_encerramento_seed42](../scientific_results/e4_encerramento_seed42/). A auditoria reconciliou métricas e ECE das referências históricas com as tabelas publicadas e conferiu os totais das matrizes, os gaps e as diferenças reportadas.
+
+O destaque de 99,25% corresponde à acurácia interna do Plateau 50, obtida em 8.144 imagens com a semente 42 e o checkpoint da época 45. O F1 macro principal do E4, com 10 épocas e três sementes, foi de 98,1279 ± 0,2794% no teste interno completo. [Métricas do Plateau](../scientific_results/e4_encerramento_seed42/metricas.csv) · [Métricas principais por semente](../scientific_results/metricas_avaliacao/metricas_individuais.csv)
+
+Nas fontes científicas desta cópia, o valor bruto `0.9925098231827112` aparece em três registros do Plateau 50. Consta uma vez no campo `acuracia` de `metricas.csv` (linha 23) e duas no campo `final_valor` de `comparacao_historica.csv`, nas comparações com o E4 de 10 e de 20 épocas (linhas 86 e 128). O pacote local de encerramento contém cópias dessas tabelas. A documentação anterior à revisão não trazia a grafia literal de 99,25%. [Tabela de métricas](../scientific_results/e4_encerramento_seed42/metricas.csv) · [Comparações históricas](../scientific_results/e4_encerramento_seed42/comparacao_historica.csv)
 
 O F1 interno completo chegou a 98,9459% no Controle 50 e 99,0040% no Plateau 50. No cenário B, o Plateau alcançou 36,5059% de F1, frente a 31,6037% no E4 histórico de 10 épocas. Nos cenários A e C ficou abaixo dessa referência. O ECE dos dois braços aumentou nos três cenários externos frente ao E4 histórico de 10 épocas. A otimização final foi feita somente com a semente 42. O PlantDoc já havia sido analisado e seus cenários se sobrepõem. A comparação externa é exploratória e a escolha provisória do Controle 50 continua baseada na validação interna. Os modelos dos aplicativos foram preservados.
